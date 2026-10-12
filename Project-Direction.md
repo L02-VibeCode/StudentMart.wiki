@@ -1,5 +1,3 @@
-# Project Direction
-
 [[Home|← Quay lại trang chủ Wiki]]
 
 ## Tổng quan
