@@ -8,21 +8,21 @@
   <tr>
     <td>
       <strong>1. Problem</strong>
-      <ul>
-        <li>Tin đăng đồ cũ của sinh viên nằm rải rác trên Facebook Group, Marketplace, Zalo và khó tìm lại.</li>
-        <li>Feed và nội dung tự do khiến người mua khó lọc đúng sản phẩm, khu vực, giá và tình trạng mong muốn.</li>
-        <li>Giao dịch với người lạ có rủi ro về độ tin cậy, chất lượng hàng và việc hẹn gặp.</li>
-        <li>Người bán khó tiếp cận đúng người mua ở gần để thanh lý nhanh.</li>
-      </ul>
+      <p>
+        - Tin đăng đồ cũ của sinh viên nằm rải rác trên Facebook Group, Marketplace, Zalo và khó tìm lại.<br>
+        - Feed và nội dung tự do khiến người mua khó lọc đúng sản phẩm, khu vực, giá và tình trạng mong muốn.<br>
+        - Giao dịch với người lạ có rủi ro về độ tin cậy, chất lượng hàng và việc hẹn gặp.<br>
+        - Người bán khó tiếp cận đúng người mua ở gần để thanh lý nhanh.
+      </p>
     </td>
     <td>
       <strong>2. Solution</strong>
-      <ul>
-        <li>Đăng tin có cấu trúc gồm ảnh, danh mục, tình trạng, giá và khu vực.</li>
-        <li>Tìm kiếm và lọc cơ bản theo danh mục, giá và khu vực gần.</li>
-        <li>Liên hệ trực tiếp giữa người mua và người bán trên ứng dụng.</li>
-        <li>Xác thực bằng email trường và khuyến khích hai bên tự hẹn gặp tại trường hoặc KTX để xem đồ, sau đó thanh toán trực tiếp.</li>
-      </ul>
+      <p>
+        - Đăng tin có cấu trúc gồm ảnh, danh mục, tình trạng, giá và khu vực.<br>
+        - Tìm kiếm và lọc cơ bản theo danh mục, giá và khu vực gần.<br>
+        - Liên hệ trực tiếp giữa người mua và người bán trên ứng dụng.<br>
+        - Xác thực bằng email trường và khuyến khích hai bên tự hẹn gặp tại trường hoặc KTX để xem đồ, sau đó thanh toán trực tiếp.
+      </p>
     </td>
     <td>
       <strong>3. Unique Value Proposition</strong>
@@ -35,27 +35,27 @@
     <td>
       <strong>4. Customer Segments</strong>
       <p><strong>Người dùng chính:</strong></p>
-      <ul>
-        <li>Sinh viên đại học hoặc cao đẳng từng mua hoặc bán đồ cũ.</li>
-        <li>Sinh viên cần tiết kiệm chi phí khi mua giáo trình, đồ phòng trọ hoặc phụ kiện công nghệ.</li>
-        <li>Sinh viên chuyển trọ, trả KTX hoặc kết thúc học kỳ cần thanh lý đồ.</li>
-      </ul>
+      <p>
+        - Sinh viên đại học hoặc cao đẳng từng mua hoặc bán đồ cũ.<br>
+        - Sinh viên cần tiết kiệm chi phí khi mua giáo trình, đồ phòng trọ hoặc phụ kiện công nghệ.<br>
+        - Sinh viên chuyển trọ, trả KTX hoặc kết thúc học kỳ cần thanh lý đồ.
+      </p>
       <p><strong>Phân khúc pilot ưu tiên:</strong></p>
-      <ul>
-        <li>Sinh viên sống ở KTX hoặc trọ gần trường.</li>
-        <li>Sinh viên phát sinh nhu cầu mua hoặc bán ít nhất mỗi học kỳ.</li>
-      </ul>
+      <p>
+        - Sinh viên sống ở KTX hoặc trọ gần trường.<br>
+        - Sinh viên phát sinh nhu cầu mua hoặc bán ít nhất mỗi học kỳ.
+      </p>
     </td>
     <td>
       <strong>5. Key Metrics</strong>
-      <ul>
-        <li>Số tài khoản hoàn tất đăng ký hoặc xác thực.</li>
-        <li>Số tin đăng mới mỗi tuần.</li>
-        <li>Tỷ lệ tin đăng nhận được ít nhất một lượt liên hệ.</li>
-        <li>Tỷ lệ người tìm kiếm xem được sản phẩm phù hợp.</li>
-        <li>Số giao dịch được người dùng tự xác nhận hoàn tất.</li>
-        <li>Tỷ lệ người dùng quay lại sau lần dùng đầu tiên.</li>
-      </ul>
+      <p>
+        - Số tài khoản hoàn tất đăng ký hoặc xác thực.<br>
+        - Số tin đăng mới mỗi tuần.<br>
+        - Tỷ lệ tin đăng nhận được ít nhất một lượt liên hệ.<br>
+        - Tỷ lệ người tìm kiếm xem được sản phẩm phù hợp.<br>
+        - Số giao dịch được người dùng tự xác nhận hoàn tất.<br>
+        - Tỷ lệ người dùng quay lại sau lần dùng đầu tiên.
+      </p>
     </td>
     <td>
       <strong>6. Unfair Advantage</strong>
@@ -69,33 +69,33 @@
     <td>
       <strong>7. Channels</strong>
       <p><strong>Giai đoạn pilot:</strong></p>
-      <ul>
-        <li>Group lớp, KTX và cộng đồng sinh viên.</li>
-        <li>Bạn bè hoặc người quen của thành viên nhóm.</li>
-        <li>Câu lạc bộ hoặc đơn vị sinh viên nếu được cho phép.</li>
-        <li>Giới thiệu từ người dùng đã đăng tin hoặc mua thành công.</li>
-      </ul>
+      <p>
+        - Group lớp, KTX và cộng đồng sinh viên.<br>
+        - Bạn bè hoặc người quen của thành viên nhóm.<br>
+        - Câu lạc bộ hoặc đơn vị sinh viên nếu được cho phép.<br>
+        - Giới thiệu từ người dùng đã đăng tin hoặc mua thành công.
+      </p>
       <p>Nhóm sẽ bắt đầu trong một cộng đồng nhỏ để seed nguồn cung trước, thay vì quảng bá đại trà.</p>
     </td>
     <td>
       <strong>8. Cost Structure</strong>
       <p><strong>Trong học kỳ và MVP:</strong></p>
-      <ul>
-        <li>Thời gian thiết kế, phát triển và kiểm thử ứng dụng.</li>
-        <li>Backend, cơ sở dữ liệu, lưu ảnh và push notification ở quy mô nhỏ.</li>
-        <li>Chi phí hoặc lợi ích nhỏ để tuyển người tham gia nghiên cứu nếu cần.</li>
-        <li>Thời gian kiểm duyệt hoặc hỗ trợ người dùng trong pilot.</li>
-      </ul>
+      <p>
+        - Thời gian thiết kế, phát triển và kiểm thử ứng dụng.<br>
+        - Backend, cơ sở dữ liệu, lưu ảnh và push notification ở quy mô nhỏ.<br>
+        - Chi phí hoặc lợi ích nhỏ để tuyển người tham gia nghiên cứu nếu cần.<br>
+        - Thời gian kiểm duyệt hoặc hỗ trợ người dùng trong pilot.
+      </p>
       <p>MVP chưa xây giao vận, giữ tiền trung gian hay hệ thống thanh toán riêng để tránh tăng chi phí và độ phức tạp.</p>
     </td>
     <td>
       <strong>9. Revenue Streams</strong>
       <p><strong>MVP:</strong> miễn phí cho người dùng; mục tiêu là kiểm chứng nhu cầu và hành vi, không phải tạo doanh thu ngay.</p>
       <p><strong>Chỉ xem xét sau khi có bằng chứng về mức sử dụng:</strong></p>
-      <ul>
-        <li>Gói đẩy tin hoặc làm nổi bật tin đăng tùy chọn.</li>
-        <li>Công cụ hỗ trợ đăng tin cho người bán thường xuyên.</li>
-      </ul>
+      <p>
+        - Gói đẩy tin hoặc làm nổi bật tin đăng tùy chọn.<br>
+        - Công cụ hỗ trợ đăng tin cho người bán thường xuyên.
+      </p>
       <p>Nhóm không giả định thu phí giao dịch trong giai đoạn đầu vì người dùng sinh viên nhạy cảm về giá.</p>
     </td>
   </tr>
