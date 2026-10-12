@@ -55,7 +55,6 @@ Do đó, nhóm không đặt mục tiêu “thay thế Facebook” trong giai đ
 ## Nguồn tham khảo
 
 - [Facebook Marketplace – giới thiệu mua bán trong cộng đồng địa phương](https://about.fb.com/news/2016/10/introducing-marketplace-buy-and-sell-with-your-local-community/)
-- [Facebook Help Center – các cách bán hàng trên Facebook](https://www.facebook.com/help/550954179351183/)
 - [Chợ Tốt – trang mua bán, rao vặt trực tuyến](https://www.chotot.com/)
 - [Chợ Tốt trên App Store – tính năng tìm kiếm, lọc, chat và thông báo](https://apps.apple.com/vn/app/ch%E1%BB%A3-t%E1%BB%91t-chuy%C3%AAn-mua-b%C3%A1n-online/id790034666)
 - [Zalo – nền tảng giao tiếp và trò chuyện nhóm](https://www.zalo.me/vi/)
