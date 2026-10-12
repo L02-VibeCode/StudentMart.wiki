@@ -1,5 +1,3 @@
-[[Home|← Quay lại trang chủ Wiki]]
-
 ## Tổng quan
 
 StudentMart là ứng dụng mobile hỗ trợ sinh viên mua, bán và trao đổi đồ đã qua sử dụng trong cùng cộng đồng sinh viên.
