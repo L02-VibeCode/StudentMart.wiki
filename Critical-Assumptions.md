@@ -8,119 +8,77 @@ Nhóm sử dụng khảo sát sàng lọc và hành vi tự báo cáo để ki�
 
 Khảo sát V1 có 13 phản hồi sàng lọc và 11 người tiếp tục. Các kết quả là tự báo cáo/ý định trong mẫu nhỏ, chưa phải hành vi sử dụng StudentMart. Mã E-SV1 được định nghĩa ở [User and Market Research](User-and-Market-Research). D1–D5 là quyết định phạm vi, không phải bằng chứng người dùng.
 
-| Mã | Giả định cần kiểm chứng | Quyết định có thể thay đổi |
-| --- | --- | --- |
-| A1 | Sinh viên có nhu cầu mua hoặc bán đồ cũ lặp lại và gặp các pain point đủ rõ khi dùng những kênh hiện tại. | Giữ hướng xây marketplace sinh viên, hoặc thu hẹp sang một nhóm hàng/pain point cụ thể hơn. |
-| A2 | Xác thực bằng email trường và ưu tiên giao dịch trong cùng trường/KTX làm sinh viên cảm thấy tin cậy, thuận tiện hơn và chấp nhận được trong MVP. | Giữ, đơn giản hóa hoặc loại bỏ xác thực email trường; quyết định có ưu tiên bộ lọc theo khu vực/KTX và giao dịch gặp trực tiếp hay không. |
-| A3 | Sinh viên có khả năng dùng thử StudentMart nếu app có nguồn cung ban đầu và giải quyết đúng rào cản chính của họ. | Xác định cách seed tin đăng, phạm vi pilot và tính năng nào cần ưu tiên trong MVP để giảm rủi ro cold-start. |
+| Mã | Giả định cần kiểm chứng | Vì sao quan trọng? | Quyết định có thể thay đổi |
+|---|---|---|---|
+| A1 | Khi mua hoặc bán đồ cũ, sinh viên gặp khó khăn đáng kể trong việc tìm món đồ hoặc người giao dịch phù hợp ở khu vực thuận tiện trên các kênh hiện tại. | Nếu kênh hiện tại đã đáp ứng tốt, một marketplace mới có thể không tạo thêm giá trị rõ ràng. | Giữ định hướng, thu hẹp nhóm hàng/người dùng hoặc điều chỉnh vấn đề cần giải quyết. |
+| A2 | Xác thực email trường tùy chọn cung cấp một tín hiệu hữu ích khi người dùng cân nhắc liên hệ. | Tính năng có thể bổ sung thông tin tin cậy nhưng cũng có thể gây phiền hoặc bị hiểu quá mức. | Điều chỉnh luồng xác thực, cách giải thích và hiển thị nhãn verify. |
+| A3 | Giao dịch gần và tự hẹn gặp phù hợp với nhu cầu của sinh viên mục tiêu. | Khu vực phục vụ và hình thức giao dịch trực tiếp là nền tảng của MVP. | Điều chỉnh phạm vi pilot, bộ lọc khu vực và cách hỗ trợ thỏa thuận địa điểm. |
+| A4 | Khi có nguồn tin phù hợp, một số sinh viên sẵn sàng thử StudentMart dù đang quen với các nền tảng hiện có. | Marketplace cần cả người đăng và người tìm; thiếu một phía sẽ làm giảm giá trị cho phía còn lại. | Thay đổi cách chuẩn bị nguồn cung, tuyển người dùng và tổ chức pilot. |
+| A5 | Nhóm có thể tiếp cận người dùng và nguồn tin thật trong một cộng đồng nhỏ để kiểm chứng sản phẩm. | Nếu chỉ nhận ý kiến từ bạn bè, nhóm khó đánh giá nhu cầu và hành vi thực tế. | Điều chỉnh kênh tuyển, địa bàn và lịch nghiên cứu. |
 
-## Người trả lời mục tiêu và tuyển mẫu
+## Khảo sát V1 đã cho nhóm biết điều gì?
 
-| Nhóm người trả lời | Điều kiện hợp lệ | Cách nhận diện trong form | Kênh tuyển |
-| --- | --- | --- | --- |
-| Sinh viên từng mua/bán đồ cũ | Trong 1 năm gần đây đã mua, tìm mua, bán hoặc thanh lý ít nhất một món đồ cũ. | Câu sàng lọc đầu tiên: chọn một trong ba đáp án đã từng mua/bán/thanh lý. | Lớp học, ký túc xá, group sinh viên, group mua bán quanh trường, bạn bè. |
-| Sinh viên có nhu cầu thường xuyên hơn | Phát sinh nhu cầu hàng tháng hoặc mỗi học kỳ. | Câu 4. | Dùng để tìm hiểu nhóm early adopters cho pilot. |
-| Sinh viên ở gần trường/KTX | Ở KTX, trọ hoặc có bán kính di chuyển ngắn đến trường. | Câu 2 và câu 3. | Dùng để đánh giá tính phù hợp của giao dịch gần/gặp trực tiếp. |
+Khảo sát có **13 phản hồi sàng lọc và 11 người tiếp tục trả lời**. Kết quả giúp nhóm nhận diện một số vấn đề ban đầu, nhưng vẫn là dữ liệu tự báo cáo trong mẫu nhỏ.
 
-Người chọn **“Chưa từng có nhu cầu mua hoặc bán đồ cũ bao giờ”** ở câu sàng lọc sẽ không được đưa vào phân tích chính, vì không thuộc nhóm người dùng mục tiêu.
+| Kết quả khảo sát | Ý nghĩa đối với giả định |
+|---|---|
+| Q4: 6/11 có nhu cầu khoảng mỗi năm, 3/11 rất hiếm, 2/11 mỗi học kỳ; không có người chọn hàng tháng. | Không nên mặc định sinh viên mua bán đồ cũ thường xuyên. Sản phẩm cần hữu ích khi nhu cầu xuất hiện. |
+| Q9: 9/11 chọn group Facebook là kênh chính. | StudentMart phải tạo thêm lợi ích so với thói quen và cộng đồng đã có. |
+| Q10: 4/11 chọn tin bị trôi và 4/11 chọn tình trạng hỏi rồi không phản hồi. Đây là câu nhiều lựa chọn. | Có khó khăn được ghi nhận, nhưng chưa rõ mức nghiêm trọng và ảnh hưởng đến kết quả giao dịch. |
+| Q17: 7/11 sẵn lòng nhập OTP, 3/11 chấp nhận nếu nhanh và 1/11 không muốn. | Có tín hiệu chấp nhận thao tác, nhưng câu hỏi dẫn dắt bằng lời hứa “100% sinh viên thật”, nên chưa xác nhận giá trị của verify. |
+| Q18: 7/11 chọn món đồ ở gần hơn trong tình huống đánh đổi với giá. | Khoảng cách có thể có giá trị, nhưng đây là tình huống giả định và nhiều yếu tố thay đổi đồng thời. |
+| Q20: 5/11 lo ít tin đăng; 2/11 thấy Facebook đã đủ; 2/11 ngại tải vì đầy bộ nhớ; 2/11 ít có nhu cầu. | Nguồn cung là rào cản đáng chú ý, nhưng có đủ tin chưa chắc đã khiến người dùng cài app. |
 
-## Mapping giữa giả định và câu hỏi khảo sát
+Mẫu hiện tập trung vào sinh viên năm 3–4. Nhóm cũng chưa xác minh được tất cả người trả lời đều thuộc địa bàn phục vụ.
 
-### A1 — Nhu cầu và pain point có đủ rõ không?
+Các kết quả trên chưa chứng minh người dùng sẽ sử dụng StudentMart. Chúng giúp nhóm xác định điều cần tìm hiểu tiếp theo.
 
-**Câu hỏi nghiên cứu**
+## Giả định quan trọng nhất được chọn: A1
 
-- Nhu cầu mua/bán đồ cũ của sinh viên xảy ra với tần suất nào, trong bối cảnh nào và với loại sản phẩm nào?
-- Sinh viên hiện dùng kênh nào nhiều nhất?
-- Họ gặp khó khăn nào khi bán hoặc mua đồ cũ trên các kênh hiện tại?
+> Khi mua hoặc bán đồ cũ, sinh viên trong Làng Đại học ĐHQG TP.HCM gặp khó khăn đáng kể trong việc tìm món đồ hoặc người giao dịch phù hợp ở khu vực thuận tiện trên các kênh hiện tại; khó khăn này khiến họ phải tìm thêm kênh, mất thêm công sức hoặc bỏ dở giao dịch.
 
-**Bằng chứng từ form**
+Trong nghiên cứu này, “khó khăn đáng kể” cần gắn với một tình huống và hệ quả cụ thể, chẳng hạn:
 
-| Nội dung cần biết | Câu hỏi trong form | Bằng chứng thu được |
-| --- | --- | --- |
-| Có thuộc nhóm mục tiêu không | Câu sàng lọc | Tỷ lệ người từng phát sinh nhu cầu mua/bán đồ cũ trong 1 năm. |
-| Tần suất và bối cảnh | Câu 4, 5 | Tần suất nhu cầu và tình huống thường phát sinh thanh lý đồ. |
-| Nhóm hàng quan trọng | Câu 6, 7, 8 | Loại đồ thường bán/mua và khoảng giá giao dịch phổ biến. |
-| Alternative hiện tại | Câu 9 | Kênh được dùng nhiều nhất: Facebook group, Marketplace, Chợ Tốt hoặc Zalo/bạn bè. |
-| Pain point của người bán | Câu 10 | Tin bị trôi, bom hàng, ép giá, khó giao đồ. |
-| Pain point/rủi ro của người mua | Câu 11, 12 | Hàng không đúng mô tả, lừa cọc, thợ buôn giả sinh viên, khoảng cách đi lấy đồ. |
+- Phải tìm hoặc đăng lại trên nhiều nhóm.
+- Mất công liên hệ các tin không còn phù hợp.
+- Không tìm được người giao dịch trong khu vực thuận tiện.
+- Phải thay đổi phương án hoặc bỏ dở việc mua/bán.
 
-**Phương pháp**
+Những nhận xét chung như “Facebook hơi bất tiện” hoặc “app nghe có vẻ hay” chưa đủ để ủng hộ giả định.
 
-- Khảo sát sàng lọc và hành vi tự báo cáo qua Google Form.
-- Phân tích tần suất lựa chọn ở các câu đóng.
-- Đọc và nhóm chủ đề câu trả lời mở ở câu 21 và 22 để tìm các vấn đề chưa được liệt kê sẵn.
+## Vì sao nhóm chọn A1 để điều tra trước?
 
-### A2 — Xác thực sinh viên và giao dịch gần có thực sự tạo giá trị không?
+A1 ảnh hưởng trực tiếp đến lý do tồn tại của StudentMart. Nhóm có thể xây dựng chức năng đăng tin, tìm kiếm hoặc chat, nhưng các chức năng đó sẽ khó có ý nghĩa nếu người dùng không gặp một vấn đề đủ rõ.
 
-**Câu hỏi nghiên cứu**
+Khảo sát V1 đã ghi nhận khó khăn, song chưa cho biết chúng xảy ra trong hoàn cảnh nào, gây mất công đến đâu và người dùng đang tự giải quyết ra sao.
 
-- Sinh viên đang tự kiểm tra độ uy tín của người lạ bằng cách nào?
-- Họ có sẵn sàng xác thực email trường không?
-- Họ có ưu tiên người bán ở gần hơn dù giá có thể cao hơn không?
-- Giao dịch gặp trực tiếp và thanh toán tiền mặt/chuyển khoản có phù hợp với MVP không?
+Vì vậy, nhóm chọn A1 vì tác động của nó đến hướng sản phẩm, không phải vì đây là giả định dễ xác nhận.
 
-**Bằng chứng từ form**
+## Kết quả nghiên cứu có thể thay đổi dự án như thế nào?
 
-| Nội dung cần biết | Câu hỏi trong form | Bằng chứng thu được |
-| --- | --- | --- |
-| Cách đánh giá uy tín hiện tại | Câu 16 | Những tín hiệu tin cậy người dùng tự tìm trên mạng xã hội. |
-| Mức chấp nhận xác thực email trường | Câu 17 | Mức sẵn sàng nhập OTP và điều kiện khiến họ chấp nhận/xem là phiền. |
-| Giá trị của khoảng cách gần | Câu 18 | Lựa chọn đánh đổi giữa giá rẻ hơn và người bán ở gần. |
-| Mức chấp nhận giao dịch trực tiếp | Câu 19 | Mức phù hợp của gặp trực tiếp tại trường/KTX, chưa tích hợp thanh toán online. |
-| Bối cảnh nơi ở và di chuyển | Câu 2, 3, 12 | Khả năng giao dịch trong khu vực gần trường/KTX. |
+| Nếu nghiên cứu cho thấy… | Nhóm sẽ cân nhắc… |
+|---|---|
+| Khó khăn tìm tin hoặc người giao dịch ở gần xuất hiện trong nhiều tình huống cụ thể. | Giữ hướng tập trung vào tin có cấu trúc, tìm/lọc và khu vực giao dịch. |
+| Khó khăn tập trung ở một nhóm hàng hoặc thời điểm, như chuyển trọ. | Thu hẹp đối tượng và phạm vi thử nghiệm. |
+| Vấn đề chính là chất lượng hàng hoặc thương lượng, không phải tìm kiếm và khoảng cách. | Điều chỉnh vấn đề ưu tiên; không mặc định bộ lọc hoặc verify sẽ giải quyết được. |
+| Người dùng giao dịch thuận lợi trên kênh hiện tại và ít chịu bất tiện đáng kể. | Xem lại giá trị khác biệt trước khi mở rộng phát triển. |
+| Bằng chứng chưa rõ hoặc thiếu tình huống thực tế. | Tiếp tục nghiên cứu có mục tiêu, chưa kết luận giả định đúng. |
 
-**Phương pháp**
+## Những điều vẫn cần kiểm chứng sau
 
-- So sánh tỷ lệ lựa chọn giữa các phương án.
-- Phân tích chéo cơ bản, ví dụ: người ở KTX có ưu tiên giao dịch gần cao hơn người ở xa trường hay không.
-- Dùng câu 21 để xác định bước nào trong luồng Đăng tin → Trao đổi → Giao dịch khiến người dùng lo ngại nhất.
+A2–A5 tiếp tục được theo dõi, nhưng nhóm không cố xác nhận tất cả bằng một khảo sát.
 
-### A3 — Rào cản adoption và cold-start là gì?
+Các quyết định phạm vi hiện tại cần được phân biệt với kết luận nghiên cứu:
 
-**Câu hỏi nghiên cứu**
+- **Verify email trường là tùy chọn.** Tài khoản chưa verify vẫn được đăng tin và chat. Nhãn chỉ xác nhận quyền truy cập email trường được hỗ trợ tại thời điểm xác thực, không bảo đảm chất lượng hàng hay sự trung thực.
+- **Push tin nhắn thuộc MVP đầu tiên.** Hiệu quả của push đối với tốc độ phản hồi vẫn cần đánh giá sau.
+- **Pilot giới hạn trong một cụm thuộc Làng Đại học ĐHQG TP.HCM.** Khả năng tạo đủ nguồn tin thật chưa được kiểm chứng.
+- **Tin tìm mua và trao đổi thuộc phạm vi đã chọn.** Khảo sát về nhu cầu mua/bán chưa trực tiếp chứng minh nhu cầu sử dụng riêng hai loại tin này.
 
-- Điều gì khiến sinh viên chưa muốn cài StudentMart?
-- Tính năng nào cần ưu tiên để người dùng sẵn sàng thử phiên bản đầu tiên?
-- Hành vi trên điện thoại có ủng hộ việc phát triển ứng dụng mobile không?
+## Liên kết công việc
 
-**Bằng chứng từ form**
+- [TASK-01 — Tổng hợp và phân tích khảo sát](https://github.com/L02-VibeCode/StudentMart/issues/2).
+- [TASK-12 — Phỏng vấn bổ sung và kiểm tra cách hiểu verify](https://github.com/L02-VibeCode/StudentMart/issues/13): ưu tiên phần phỏng vấn tình huống để điều tra A1; kiểm tra verify thuộc A2 và được ghi riêng.
+- [TASK-02 — Cập nhật đánh giá bằng chứng và quyết định](https://github.com/L02-VibeCode/StudentMart/issues/3).
 
-| Nội dung cần biết | Câu hỏi trong form | Bằng chứng thu được |
-| --- | --- | --- |
-| Rào cản dùng app mới | Câu 20 | Rủi ro ít tin đăng, Facebook đã đủ, ngại cài app hoặc nhu cầu quá thấp. |
-| Tính năng MVP nên ưu tiên | Câu 22 | Đề xuất trực tiếp của người dùng về tính năng/cải tiến cần có. |
-| Điểm dễ lỗi trong luồng giao dịch | Câu 21 | Rủi ro thực tế trong bước đăng tin, trao đổi hoặc gặp giao dịch. |
-| Hành vi chụp ảnh khi đăng bán | Câu 13 | Mức phù hợp của camera với luồng đăng tin trên mobile. |
-| Kênh liên lạc và tốc độ phản hồi | Câu 14, 15 | Nhu cầu thông báo và giao tiếp nhanh trên điện thoại. |
-
-**Phương pháp**
-
-- Thống kê câu 20 để xác định rào cản lớn nhất.
-- Mã hóa câu trả lời mở ở câu 21 và 22 thành các chủ đề: nguồn cung, tin cậy, tìm kiếm/lọc, hẹn gặp, chat hoặc thông báo.
-- Ưu tiên những đề xuất lặp lại nhiều và liên quan trực tiếp đến core flow của MVP.
-
-## Tiêu chí ra quyết định
-
-Các tiêu chí này được đặt ra trước khi xem kết quả để nhóm không chỉ chọn những dữ liệu ủng hộ ý tưởng.
-
-| Giả định | Bằng chứng ủng hộ | Bằng chứng thách thức | Hành động nếu chưa kết luận được |
-| --- | --- | --- | --- |
-| A1 | Phần lớn người hợp lệ phát sinh nhu cầu ít nhất mỗi học kỳ, nêu được pain point cụ thể và cho thấy Facebook/Chợ Tốt chưa giải quyết tốt một vấn đề quan trọng. | Phần lớn có nhu cầu rất hiếm, không gặp trở ngại đáng kể hoặc cho rằng alternative hiện tại đã đủ tốt. | Phỏng vấn sâu 5–8 người có hành vi mua/bán gần đây để làm rõ pain point nào thực sự đáng giải quyết. |
-| A2 | Đa số sẵn sàng xác thực email trường hoặc chấp nhận nếu thao tác nhanh; đa số ưu tiên người bán gần và chấp nhận giao dịch trực tiếp cho MVP. | Nhiều người từ chối OTP, không coi giao dịch gần là quan trọng hoặc bắt buộc có thanh toán online. | Rút gọn luồng xác thực, thử lựa chọn đăng nhập khác và hỏi sâu lý do thiếu tin tưởng. |
-| A3 | Rào cản chính có thể giải quyết bằng seed tin đăng ban đầu, bộ lọc phù hợp hoặc cơ chế tăng tin cậy; người dùng đề xuất các tính năng nằm trong phạm vi MVP. | “Ít người đăng” là rào cản áp đảo và người dùng không có lý do thử app mới dù có tính năng cơ bản. | Thu hẹp pilot vào một trường/KTX hoặc một danh mục hàng; thử thu thập tin đăng thật trước khi xây thêm tính năng. |
-
-## Giới hạn của bằng chứng
-
-- Form chủ yếu thu thập hành vi và ý định **tự báo cáo**, chưa chứng minh người dùng sẽ thật sự đăng tin hoặc giao dịch trên StudentMart.
-- Mẫu tuyển từ cộng đồng sinh viên gần nhóm có thể chưa đại diện cho toàn bộ sinh viên.
-- Câu 18 là tình huống giả định; lựa chọn thực tế có thể khác khi sản phẩm, chất lượng và mức giá thay đổi.
-- Form chưa đo trực tiếp số lượng tin đăng thật mà nhóm có thể tạo trong một khu vực nhỏ, nên rủi ro cold-start vẫn cần được kiểm chứng bằng pilot sau khảo sát.
-
-## Bước tiếp theo sau khảo sát
-
-1. Xuất kết quả form, loại các phản hồi không thuộc nhóm mục tiêu theo câu sàng lọc.
-2. Tổng hợp số liệu theo ba giả định A1, A2 và A3.
-3. Chọn 5–8 người có hành vi mua/bán gần đây để phỏng vấn ngắn, đặc biệt là những người nêu pain point hoặc rào cản rõ ràng.
-4. Cập nhật trang `User and Market Research` bằng số liệu thực tế.
-5. Ghi quyết định Keep, Revise hoặc Investigate Further trong trang `Evidence Evaluation and Product Decisions`.
+---
