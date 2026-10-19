@@ -1,230 +1,237 @@
-# 1. User & Market Research
+# User and Market Research — Nghiên cứu người dùng và thị trường
 
-## 1.1. Tổng quan Nghiên cứu & Phương pháp Thu thập Bằng chứng
+## 1. Mục tiêu và phương pháp
 
-Để kiểm chứng các giả định cốt lõi về nhu cầu, rào cản tin cậy và khả năng chấp nhận ứng dụng **StudentMart**, nhóm đã thực hiện nghiên cứu định lượng kết hợp thu thập phản hồi định tính thông qua kĩ thuật **Khảo sát Sàng lọc & Hành vi Tự báo cáo (Screening Survey & Self-reported Behavior)**.
+Nghiên cứu tìm hiểu nhu cầu mua/bán đồ cũ của sinh viên, cách sử dụng các kênh hiện tại và những khó khăn có thể ảnh hưởng đến giao dịch. Trọng tâm là A1: khó khăn khi tìm món đồ hoặc người giao dịch phù hợp trong khu vực thuận tiện.
 
-* **Công cụ thu thập:** Google Form khảo sát trực tuyến.
-* **Thời gian thu thập:** Từ ngày 29/09/2026 đến ngày 12/10/2026.
-* **Mục tiêu nghiên cứu:**
-  1. Xác định tần suất phát sinh nhu cầu, nhóm mặt hàng phổ biến và mức giá giao dịch đồ cũ của sinh viên.
-  2. Bóc tách các phiền toái (pain points) thực tế khi giao dịch trên các nền tảng hiện hữu (Facebook Group, Chợ Tốt, Marketplace).
-  3. Đo lường mức độ chấp nhận của sinh viên đối với tính năng **Xác thực Email trường (@...edu.vn)** và **Giao dịch hẹn gặp trực tiếp trong khuôn viên trường/KTX**.
-  4. Nhận diện rào cản lớn nhất khiến sinh viên chưa muốn cài đặt ứng dụng mới (Rủi ro Cold-start).
+Phương pháp được sử dụng là khảo sát trực tuyến có câu hỏi sàng lọc, kết hợp câu hỏi về hành vi tự báo cáo và lựa chọn trong tình huống giả định.
+
+| Nội dung | Thông tin |
+|---|---|
+| Công cụ | [Google Form khảo sát StudentMart](https://forms.gle/sPy4KpHRhiewLGqE6). |
+| Thời gian | 29/09/2026–12/10/2026 theo báo cáo thu thập; cần đối chiếu với lịch sử phản hồi khi xuất dữ liệu. |
+| Kênh tuyển | Các nhóm học tập, KTX, câu lạc bộ và cộng đồng mua bán sinh viên theo báo cáo thu thập. |
+| Cách chọn mẫu | Tuyển thuận tiện qua các cộng đồng có thể tiếp cận; người tham gia tự nguyện trả lời. |
+| Sàng lọc | Hỏi về nhu cầu mua hoặc bán đồ cũ trong một năm gần đây. Người chọn chưa có nhu cầu được kết thúc khảo sát. |
+| Nguồn phân tích | Nội dung câu hỏi và sáu ảnh tổng hợp kết quả V1. |
+| Dữ liệu chưa có để đối chiếu | Dữ liệu từng phản hồi, câu trả lời gốc Q21–Q22 và nhật ký tuyển chi tiết. |
+
+Kết quả phản ánh trải nghiệm và ý định do người tham gia cung cấp. Chưa có quan sát trực tiếp quá trình giao dịch hoặc dữ liệu sử dụng StudentMart.
+
+## 2. Thành phần mẫu khảo sát
+
+### 2.1. Kết quả sàng lọc
+
+Ảnh kết quả ghi nhận **13 phản hồi sàng lọc**, trong đó **11 người tiếp tục** và **2 người kết thúc** do không phát sinh nhu cầu theo câu hỏi lọc.
+
+| Nhóm phản hồi | Số người |
+|---|---:|
+| Có nhu cầu cả mua và bán | 4 |
+| Chỉ có nhu cầu bán | 2 |
+| Chỉ có nhu cầu mua | 5 |
+| Không có nhu cầu | 2 |
+| **Tổng** | **13** |
+
+Các câu Q1–Q20 có 11 phản hồi. Số liệu dưới đây sử dụng mẫu số 11, trừ khi có ghi chú khác.
+
+### 2.2. Đặc điểm người trả lời
+
+| Đặc điểm | Kết quả |
+|---|---|
+| Năm học | 8/11 sinh viên năm 4/năm cuối; 3/11 sinh viên năm 3. |
+| Nơi ở | 7/11 ở trọ hoặc nhà thuê; 2/11 ở KTX; 2/11 sống cùng gia đình. |
+| Khoảng cách di chuyển thường ngày đến trường | Dưới 1 km: 2/11; 1–3 km: 4/11; 3–7 km: 2/11; trên 7 km: 3/11. |
+
+Mẫu tập trung vào sinh viên năm trên và người thuê trọ. Năm học không đủ để suy ra mức kinh nghiệm giao dịch. Thông tin nơi ở và khoảng cách đi học cũng chưa xác nhận tất cả người trả lời thuộc Làng Đại học ĐHQG TP.HCM.
+
+## 3. Kết quả nghiên cứu
+
+### 3.1. Nhu cầu chủ yếu xuất hiện theo thời điểm
+
+| Nội dung | Kết quả |
+|---|---|
+| Tần suất nhu cầu — Q4 | Khoảng mỗi năm: 6/11; rất hiếm: 3/11; mỗi học kỳ: 2/11; hàng tháng: 0/11. |
+| Tình huống thanh lý — Q5 | Nâng cấp thiết bị: 5/11; chuyển trọ/trả KTX: 4/11; kết thúc môn học/năm học: 1/11; chưa có nhu cầu bán: 1/11. |
+
+Kết quả không hỗ trợ giả định sinh viên mua/bán đồ cũ thường xuyên. Nhu cầu trong mẫu gắn nhiều hơn với thay đổi thiết bị và chỗ ở.
+
+Điều này gợi ý sản phẩm cần giúp hoàn thành một nhu cầu cụ thể khi phát sinh. Tần suất mở app hằng ngày chưa phải thước đo phù hợp để đánh giá giá trị của StudentMart.
+
+### 3.2. Công nghệ và gia dụng được lựa chọn nhiều
+
+Q6–Q7 là câu nhiều lựa chọn. Các số đếm thể hiện số người chọn phương án trong 11 người trả lời, không phải tỷ trọng giao dịch hoặc quy mô thị trường.
+
+| Nhóm hàng | Thường bán — Q6 | Thường tìm mua — Q7 |
+|---|---:|---:|
+| Công nghệ/phụ kiện | 9/11 | 8/11 |
+| Gia dụng | 5/11 | 5/11 |
+| Sách/giáo trình | 3/11 | 1/11 |
+| Quần áo | 1/11 | 1/11 |
+| Phương tiện đi lại | 0/11 | 2/11 |
+
+Công nghệ và gia dụng là hai nhóm hàng đáng ưu tiên tìm hiểu thêm trong mẫu hiện tại. Kết quả chưa đủ để loại sách/giáo trình hoặc kết luận đây là cơ cấu nhu cầu của toàn bộ sinh viên.
+
+Giá trị món đồ thường giao dịch được phân bố như sau:
+
+| Khoảng giá — Q8 | Số người |
+|---|---:|
+| Dưới 100.000 đồng | 1/11 |
+| 100.000–300.000 đồng | 4/11 |
+| 300.000–1.000.000 đồng | 2/11 |
+| Trên 1.000.000 đồng | 4/11 |
+
+Mẫu có cả nhu cầu giá trị thấp và cao; không phù hợp để mặc định mọi giao dịch đều là món đồ nhỏ, giá rẻ.
+
+### 3.3. Facebook là kênh chính trong mẫu
+
+| Kênh mua/bán chính — Q9 | Số người |
+|---|---:|
+| Group Facebook | 9/11 |
+| Facebook Marketplace | 1/11 |
+| Chợ Tốt | 1/11 |
+
+Về liên lạc, Q14 ghi nhận 10/11 chọn Messenger và 1/11 chọn Zalo.
+
+Các kênh hiện tại đã có vị trí rõ trong thói quen của người trả lời. Tuy nhiên, mức sử dụng cao chưa cho biết nguyên nhân là nguồn cung, cộng đồng quen thuộc, trải nghiệm tốt hay yếu tố khác. Đây là nội dung cần làm rõ qua tình huống giao dịch cụ thể.
+
+Các số liệu này mô tả mẫu khảo sát, không phải thị phần của nền tảng.
+
+### 3.4. Có khó khăn và sự cố được tự báo cáo
+
+**Khó khăn khi bán — Q10**
+
+| Phương án | Số người chọn |
+|---|---:|
+| Người mua hỏi rồi không phản hồi | 4/11 |
+| Tin đăng bị trôi | 4/11 |
+| Trả giá quá mức hoặc hẹn nhưng không đến | 3/11 |
+| Chưa từng đăng bán | 5/11 |
+
+**Sự cố khi mua — Q11**
+
+| Phương án | Số người chọn |
+|---|---:|
+| Người bán chuyên nghiệp/cửa hàng giả sinh viên | 5/11 |
+| Hàng không đúng mô tả | 4/11 |
+| Lừa cọc | 2/11 |
+| Không đến hẹn hoặc món đồ đã bán | 1/11 |
+| Chỉ từng bán hoặc chưa gặp sự cố | 5/11 |
+
+Hai câu hỏi cho thấy các vấn đề về khả năng tiếp cận tin, phản hồi và độ tin cậy. Tuy nhiên, chưa có thông tin về số lần xảy ra, mức thiệt hại hoặc việc giao dịch có bị bỏ dở hay không.
+
+Q10–Q11 là câu nhiều lựa chọn, không cộng các số đếm để tính tổng số người gặp vấn đề. Phương án gộp “chỉ từng bán hoặc chưa gặp sự cố” ở Q11 cũng không cho phép xác định chính xác tỷ lệ người mua từng gặp sự cố.
+
+Chưa có dữ liệu từng phản hồi để gán các sự cố này cho riêng Facebook, Marketplace hoặc Chợ Tốt.
+
+### 3.5. Giao dịch gần có tín hiệu phù hợp, nhưng vẫn có đánh đổi
+
+| Nội dung | Kết quả |
+|---|---|
+| Khoảng cách từng đi lấy đồ — Q12 | 3–7 km: 7/11; dưới 1 km: 2/11; chưa từng đến lấy: 2/11. |
+| Lựa chọn giá và khoảng cách — Q18 | 7/11 chọn món 200.000 đồng ở khoảng 300 m; 4/11 chọn món 160.000 đồng ở khoảng 8 km. |
+| Gặp trực tiếp và tự thanh toán — Q19 | 7/11 thấy phù hợp; 3/11 chỉ chấp nhận với món dưới 300.000 đồng; 1/11 muốn có thanh toán trong app. |
+
+Q18 cho thấy một phần người trả lời ưu tiên sự thuận tiện trong tình huống được đưa ra. Tuy nhiên, giá, khoảng cách và bối cảnh người bán thay đổi đồng thời; không thể suy ra mức sẵn sàng trả thêm trong thực tế hoặc khẳng định khoảng cách là nguyên nhân duy nhất.
+
+Q19 có tín hiệu ủng hộ giao dịch trực tiếp, nhưng 3/11 người kèm điều kiện về giá trị món đồ. Vì vậy, không diễn giải 10/11 người thành mức chấp nhận vô điều kiện.
+
+### 3.6. Xác thực email có mức chấp nhận ban đầu, chưa chứng minh hiệu quả tạo tin cậy
+
+Q16 ghi nhận cách đánh giá người giao dịch:
+
+| Cách kiểm tra | Số người |
+|---|---:|
+| Xem hồ sơ cá nhân | 6/11 |
+| Dựa vào bạn chung hoặc cộng đồng trường | 4/11 |
+| Chọn gặp ở nơi đông người/KTX | 1/11 |
+
+Q17 ghi nhận:
+
+| Mức chấp nhận nhập OTP email trường | Số người |
+|---|---:|
+| Sẵn lòng | 7/11 |
+| Chỉ chấp nhận nếu thao tác nhanh | 3/11 |
+| Không muốn | 1/11 |
+
+Câu hỏi Q17 sử dụng lời hứa “đảm bảo 100% sinh viên thật”. Cách diễn đạt này có thể làm tăng mức đồng ý và không phản ánh đúng thiết kế verify tùy chọn của StudentMart.
+
+Kết quả chỉ cho thấy phản hồi đối với thao tác được mô tả. Nó chưa chứng minh người dùng hiểu đúng nhãn verify, tự nguyện xác thực trong sản phẩm hoặc giao dịch an toàn hơn nhờ tính năng này.
+
+### 3.7. Hành vi trên điện thoại phù hợp với đăng tin và trao đổi ngắn
+
+| Nội dung | Kết quả |
+|---|---|
+| Chụp ảnh để đăng tin — Q13 | Chụp rồi đăng ngay: 6/11; lưu ảnh để đăng sau: 3/11; chưa từng bán: 2/11. |
+| Thời gian phản hồi — Q15 | Dưới 15 phút: 6/11; sau vài giờ: 4/11; cuối ngày: 1/11. |
+
+Kết quả gợi ý hỗ trợ chụp/chọn ảnh, lưu bản nháp và tiếp tục hội thoại trên thiết bị cá nhân. Tuy nhiên, đây là hành vi tự báo cáo, chưa chứng minh ứng dụng riêng thuận tiện hơn mobile web hoặc push sẽ làm tăng tốc độ phản hồi.
+
+### 3.8. Thiếu nguồn cung là rào cản nổi bật khi cân nhắc cài app
+
+| Rào cản lớn nhất — Q20 | Số người |
+|---|---:|
+| Lo ít người đăng, không có món cần tìm | 5/11 |
+| Facebook đã đủ đáp ứng nhu cầu | 2/11 |
+| Ngại tải thêm app vì đầy bộ nhớ | 2/11 |
+| Ít phát sinh nhu cầu | 2/11 |
+
+Nguồn tin phù hợp là yếu tố cần được chuẩn bị khi thử nghiệm sản phẩm. Dù vậy, khảo sát chưa chứng minh chỉ cần có đủ tin là người dùng sẽ cài app.
+
+Các rào cản còn lại cho thấy cần cân nhắc lợi ích so với kênh hiện có, dung lượng ứng dụng và tần suất nhu cầu. Q20 không đặt ra một giới hạn dung lượng cụ thể.
+
+## 4. Những kết quả thách thức kỳ vọng ban đầu
+
+| Kỳ vọng hoặc nhận định ban đầu | Kết quả cần xem xét |
+|---|---|
+| Sinh viên có nhu cầu mua/bán thường xuyên. | Q4 chủ yếu ghi nhận nhu cầu theo năm hoặc rất hiếm. |
+| Có khó khăn trên kênh hiện tại thì người dùng sẽ muốn chuyển sang app mới. | Facebook vẫn là kênh chính của 9/11 người; 2/11 chọn “Facebook đã đủ” là rào cản cài app. Chưa có dữ liệu từng người để xác định mức trùng giữa các nhóm trả lời. |
+| Gặp trực tiếp phù hợp với mọi giao dịch. | 3/11 chỉ chấp nhận với món dưới 300.000 đồng, trong khi 4/11 chọn khoảng giá thường giao dịch trên 1.000.000 đồng. Hai kết quả cho thấy cần nghiên cứu theo giá trị món hàng, không có nghĩa đó là cùng những người trả lời. |
+| Sẵn sàng nhập OTP đồng nghĩa verify tạo được tin cậy. | Q17 có cách hỏi dẫn dắt và chưa kiểm tra mức hiểu đúng nhãn hoặc hành vi xác thực thực tế. |
+
+Ngoài ra, Q10 có 5/11 chọn chưa từng đăng bán, còn Q13 có 2/11 chọn chưa từng bán. Sự khác biệt có thể liên quan đến cách hiểu hoặc phạm vi câu hỏi; cần dữ liệu từng phản hồi để đối chiếu trước khi loại mẫu hay tính tỷ lệ riêng người bán.
+
+## 5. Giới hạn của bằng chứng
+
+- **Tính đại diện:** Mẫu được tuyển thuận tiện, tập trung sinh viên năm 3–4; chưa bao phủ các năm học và khu vực sinh sống.
+- **Mức phù hợp với địa bàn:** Nơi ở và khoảng cách đi học chưa xác nhận người trả lời thuộc Làng Đại học ĐHQG TP.HCM.
+- **Chất lượng câu hỏi:** Q17 dẫn dắt; Q18 thay đổi nhiều yếu tố; Q11 gộp các trường hợp khác nhau vào một lựa chọn.
+- **Độ chi tiết:** Ảnh tổng hợp không cho phép phân tích chéo hoặc kiểm tra toàn bộ tính nhất quán của từng phản hồi.
+- **Dữ liệu mở:** Chưa có câu trả lời gốc Q21–Q22 để xác nhận chủ đề, tần suất đề xuất hoặc trích dẫn.
+- **Khả năng suy rộng:** Số phản hồi không phải ngưỡng xác nhận sản phẩm. Kết luận còn phụ thuộc vào sự phù hợp của người tham gia, cách tuyển và cách đặt câu hỏi.
+
+Các dạng bằng chứng được phân biệt như sau:
+
+| Dạng bằng chứng | Nội dung hiện có | Phạm vi kết luận |
+|---|---|---|
+| Hành vi quá khứ tự báo cáo | Kênh đã dùng, cách chụp ảnh, sự cố từng gặp, khoảng cách từng đi. | Mô tả lời kể của người trả lời, chưa được quan sát độc lập. |
+| Ý định và lựa chọn giả định | Chấp nhận OTP, lựa chọn giá/khoảng cách, đánh giá luồng giao dịch, rào cản cài app. | Gợi ý kỳ vọng và điều kiện chấp nhận, chưa xác nhận hành vi tương lai. |
+| Quan sát trực tiếp | Chưa có trong đợt khảo sát này. | Chưa đánh giá được thao tác thực tế. |
+| Hành vi sử dụng StudentMart | Chưa có. | Chưa kết luận được adoption, hiệu quả tính năng hoặc kết quả giao dịch. |
+
+## 6. Hàm ý đối với sản phẩm
+
+| Phát hiện | Hàm ý |
+|---|---|
+| Nhu cầu chủ yếu xuất hiện theo thời điểm. | Ưu tiên hoàn thành tác vụ khi có nhu cầu; không mặc định tần suất dùng hằng ngày. |
+| Công nghệ và gia dụng được chọn nhiều trong mẫu. | Ưu tiên tìm hiểu và chuẩn bị nguồn tin thuộc hai nhóm này, đồng thời giữ khả năng kiểm chứng các danh mục khác. |
+| Có khó khăn về tin trôi, phản hồi và thông tin hàng. | Tiếp tục điều tra A1 qua tình huống giao dịch cụ thể trước khi kết luận chức năng nào giải quyết được vấn đề. |
+| Giao dịch gần có tín hiệu phù hợp. | Giữ hướng chọn/lọc khu vực và thử nghiệm trong một cụm nhỏ; chưa có căn cứ yêu cầu GPS. |
+| Q17 chưa phản ánh đúng verify tùy chọn. | Giữ luồng xác thực tùy chọn, giải thích rõ giới hạn nhãn và kiểm tra cách hiểu trong nghiên cứu bổ sung. |
+| Thiếu tin là rào cản nổi bật. | Chuẩn bị nguồn tin thật và tuyển cả người mua lẫn người bán trước khi mở rộng pilot. |
+| Có người thấy Facebook đã đủ. | Đánh giá lợi ích bổ sung bằng tác vụ cụ thể, không chỉ dựa trên mức yêu thích ý tưởng. |
+
+Đối với **A1**, khảo sát cung cấp dấu hiệu ban đầu về khó khăn khi tìm và trao đổi đồ cũ, nhưng chưa làm rõ mức độ ảnh hưởng đến kết quả giao dịch. Bước tiếp theo là phỏng vấn về lần mua/bán gần nhất, bao gồm cả trường hợp thuận lợi và bỏ dở.
+
+## 7. Nguồn và truy vết
+
+- [Google Form khảo sát StudentMart](https://forms.gle/sPy4KpHRhiewLGqE6).
+- [Evidence Register — Ảnh kết quả khảo sát V1](Evidence-Register).
+- [TASK-01 — Tổng hợp và phân tích khảo sát](https://github.com/L02-VibeCode/StudentMart/issues/2).
+- [TASK-12 — Phỏng vấn bổ sung và kiểm tra cách hiểu verify](https://github.com/L02-VibeCode/StudentMart/issues/13).
+- [TASK-02 — Cập nhật đánh giá bằng chứng và quyết định](https://github.com/L02-VibeCode/StudentMart/issues/3).
+
+Số liệu tại trang này lấy theo ảnh tổng hợp V1. Thông tin “18 phản hồi” và các tỷ lệ riêng người mua/người bán trong bản tổng hợp trước chưa được sử dụng do chưa có dữ liệu nguồn để đối chiếu.
 
 ---
 
-## 1.2. Mẫu Khảo sát & Quy trình Sàng lọc (Sampling & Screening)
-
-Nhóm áp dụng **câu hỏi lọc đối tượng (Screening Question)** ngay đầu khảo sát để loại bỏ các phản hồi không thuộc nhóm người dùng mục tiêu.
-
-* **Tổng số phản hồi ghi nhận:** 18 mẫu.
-* **Kết quả lọc đối tượng:**
-  * **11 mẫu hợp lệ (68.8%):** Thuộc nhóm sinh viên đã từng phát sinh nhu cầu mua, bán hoặc cả hai trong vòng 1 năm qua. Toàn bộ dữ liệu phân tích chuyên sâu bên dưới được trích xuất strictly từ 11 đối tượng mục tiêu này.
-  * **5 mẫu bị loại (31.3%):** Chọn *"Chưa từng có nhu cầu mua hoặc bán đồ cũ bao giờ"* (không thuộc Customer Segment của sản phẩm).
-  * **2 mẫu ghi nhận ở biểu mẫu phụ:** Được nhóm dùng để đối chiếu bổ sung hành vi định tính.
-* **Kênh tuyển mẫu:** Group học tập, KTX trường, câu lạc bộ sinh viên và các nhóm mua bán sinh viên lân cận khu vực đại học.
-
----
-
-## 1.3. Báo cáo Kết quả Nghiên cứu Chi tiết (Important Findings)
-
-### 1.3.1. Nhân khẩu học & Bối cảnh Di chuyển (Demographics & Mobility Context)
-* **Trình độ học vấn:** 72.7% (8/11) là sinh viên năm 4/năm cuối; 27.3% (3/11) là sinh viên năm 3. Đây là nhóm sinh viên có trải nghiệm thực tế cao về dọn trọ, thay đổi thiết bị và chuẩn bị ra trường.
-* **Nơi ở hiện tại:**
-  * **63.6%** (7/11) sống tại Nhà trọ / Chung cư thuê ngoài.
-  * **18.2%** (2/11) sống tại Ký túc xá (KTX trường / KTX ĐHQG).
-  * **18.2%** (2/11) sống cùng gia đình / nhà riêng.
-* **Bán kính di chuyển thường ngày:**
-  * **36.4%** (4/11) di chuyển từ **1 km – 3 km**.
-  * **27.3%** (3/11) di chuyển **trên 7 km**.
-  * **18.2%** (2/11) di chuyển **từ 3 km – 7 km**.
-  * **18.2%** (2/11) di chuyển **dưới 1 km** (có thể đi bộ).
-
----
-
-### 1.3.2. Tần suất & Bối cảnh Phát sinh Nhu cầu
-* **Tần suất giao dịch:**
-  * **54.5%** (6/11) phát sinh nhu cầu **1 lần mỗi năm học** (vào dịp hè, dọn phòng trọ).
-  * **27.3%** (3/11) phát sinh nhu cầu **hiếm khi / đột xuất**.
-  * **18.2%** (2/11) phát sinh nhu cầu **định kỳ mỗi học kỳ** (đầu/cuối môn học).
-* **Tình huống kích hoạt thanh lý đồ đạc mạnh nhất:**
-  * **45.5%** (5/11): **Lên đời thiết bị mới** (đổi điện thoại, bàn phím, laptop...).
-  * **36.4%** (4/11): **Dọn phòng chuyển trọ / Trả phòng KTX**.
-  * **9.1%** (1/11): **Kết thúc môn học / Kết thúc năm học** thừa giáo trình.
-
----
-
-### 1.3.3. Nhóm Mặt hàng & Mức giá Giao dịch Phổ biến
-* **Mặt hàng THƯỜNG BÁN LẠI nhiều nhất (Multi-select, max 2):**
-  1. **Phụ kiện máy tính, đồ công nghệ thanh lý:** Chiếm ưu thế tuyệt đối khi xuất hiện ở **81.8%** (9/11) người bán.
-  2. **Đồ gia dụng cơ bản cho phòng trọ / KTX:** Chiếm **45.5%** (5/11).
-  3. **Giáo trình, tài liệu cương môn học:** Chiếm **27.3%** (3/11).
-* **Mặt hàng THƯỜNG TÌM MUA nhiều nhất (Multi-select, max 2):**
-  1. **Đồ công nghệ & Phụ kiện máy tính:** **72.7%** (8/11) người mua tìm kiếm.
-  2. **Đồ gia dụng cơ bản phòng trọ / KTX:** **72.7%** (8/11) người mua tìm kiếm.
-  3. **Giáo trình, tài liệu học tập:** **18.2%** (2/11).
-  4. **Phương tiện đi lại (Xe máy/xe đạp cũ):** **18.2%** (2/11).
-* **Mức giá giao dịch phổ biến nhất:**
-  * **36.4%** (4/11): Khoảng giá **100.000 – 300.000 VNĐ** (quạt, ấm siêu tốc, chuột, bàn phím...).
-  * **36.4%** (4/11): Khoảng giá **Trên 1.000.000 VNĐ** (thiết bị điện tử giá trị cao, xe máy...).
-  * **18.2%** (2/11): Khoảng giá **300.000 – 1.000.000 VNĐ** (bàn ghế, nồi chiên, màn hình phụ...).
-  * **9.1%** (1/11): Khoảng giá **Dưới 100.000 VNĐ** (sách vở, tài liệu).
-
----
-
-### 1.3.4. Kênh Hiện tại & Phân tích Pain Points (Alternatives Analysis)
-* **Kênh đang sử dụng nhiều nhất hiện nay:**
-  * **81.8%** (9/11) sử dụng **Group / Hội nhóm Facebook của trường hoặc KTX**.
-  * **9.1%** (1/11) dùng **Ứng dụng Chợ Tốt**.
-  * **9.1%** (1/11) dùng **Facebook Marketplace**.
-
-#### Phân tích Phiền toái (Pain Points) thực tế:
-* **Phiền toái từ phía NGƯỜI BÁN (Seller Pain Points):**
-  * **66.7%** (4/6 người bán) gặp tình trạng: Người mua nhắn *"Hàng còn không?"* rồi im lặng biến mất.
-  * **50.0%** (3/6 người bán) gặp tình trạng: Bài đăng bị trôi quá nhanh do group quá đông bài spam.
-  * **50.0%** (3/6 người bán) gặp tình trạng: Bị ép giá quá mức hoặc bị người mua hẹn lấy rồi "bom hẹn".
-* **Sự cố thực tế từ phía NGƯỜI MUA (Buyer Pain Points):**
-  * **71.4%** (5/7 người mua) từng bị **Thợ buôn / Cửa hàng ngoài đóng giả sinh viên** bán giá đắt.
-  * **57.1%** (4/7 người mua) mua phải **Hàng bị lỗi/hỏng khác xa so với ảnh chụp** trên bài đăng.
-  * **28.6%** (2/7 người mua) từng bị **Lừa cọc** (người bán yêu cầu chuyển cọc trước rồi chặn liên lạc).
-  * **14.3%** (1/7 người mua) bị người bán "bom hẹn" hoặc bán mất cho người khác khi đã đến nơi.
-
----
-
-### 1.3.5. Hành vi Kiểm tra Uy tín & Tính năng Xác thực Sinh viên
-* **Cách sinh viên tự xác minh độ uy tín người lạ hiện nay:**
-  * **36.4%** (4/11): Soi bạn bè chung trường hoặc học cùng khoa.
-  * **36.4%** (4/11): Vào trang cá nhân soi kỹ bài đăng, ảnh, danh sách bạn bè để tránh nick ảo/thợ buôn.
-  * **27.3%** (3/11): Không có cách xác minh rõ ràng, chủ yếu dựa vào may mắn/cảm tính.
-* **Mức độ chấp nhận Xác thực Email Trường (@...edu.vn) qua OTP:**
-  * **36.4%** (4/11): **Sẵn sàng**, vì tạo sự uy tín và an tâm không bị lừa đảo.
-  * **36.4%** (4/11): **Chỉ chấp nhận nếu việc nhận OTP diễn ra cực nhanh (dưới 30 giây)**.
-  * **18.2%** (2/11): Bỏ qua món đồ, tìm kênh khác mua chứ không nhập email trường.
-  * **9.1%** (1/11): Thấy phiền phức/không cần thiết.
-  * → **Tổng tỷ lệ chấp nhận xác thực email (Sẵn sàng + Yêu cầu OTP nhanh):** **72.7%** (8/11).
-
----
-
-### 1.3.6. Đánh đổi giữa Khoảng cách & Giá cả (Distance vs Price Trade-off)
-Khi đặt sinh viên vào tình huống lựa chọn giữa 2 phương án cho cùng một món đồ đang rất cần:
-* **63.6%** (7/11) ưu tiên chọn: **Món đồ giá 200.000 VNĐ, người bán ở cùng KTX / cách 300m, đi bộ lấy ngay trong 5 phút**.
-* **36.4%** (4/11) chọn: **Món đồ giá 160.000 VNĐ (rẻ hơn 40k), nhưng ở cách 8 km** (phải tự chạy xe máy xa hoặc tốn tiền ship).
-
-> **Insight then chốt:** Hơn **63% sinh viên sẵn sàng trả chi phí cao hơn (~20–25%)** để đổi lấy yếu tố **gần vị trí, giao dịch ngay và không phải di chuyển xa**. Đây chính là nền tảng khẳng định giá trị của tính năng định vị / lọc theo KTX/Cơ sở trường.
-
----
-
-### 1.3.7. Mức độ Chấp nhận Luồng Hoạt động MVP (Direct Meetup & Cash/Bank Transfer)
-Khi được hỏi về quy trình MVP: *Hẹn gặp trực tiếp tại trường/KTX để xem đồ rồi thanh toán tiền mặt/chuyển khoản (chưa có thanh toán online trung gian)*:
-* **63.6%** (7/11): Đánh giá **Rất phù hợp**, mua đồ cũ xem trực tiếp rồi trả tiền là an tâm nhất.
-* **27.3%** (3/11): Đánh giá **Chấp nhận được** đối với các món đồ giá trị dưới 300.000 VNĐ.
-* **9.1%** (1/11): Cảm thấy **Bất tiện**, bắt buộc phải có thanh toán online và giữ tiền trên app.
-* → **Tổng tỷ lệ ủng hộ luồng giao dịch MVP trực tiếp:** **90.9%** (10/11).
-
----
-
-### 1.3.8. Rào cản Lớn nhất khiến Sinh viên Chưa Muốn Cài App (Cold-start Risk)
-* **45.5%** (5/11): **Sợ app mới ít người đăng bán nên không có món đồ mình cần** (Rủi ro thiếu hụt nguồn cung / Chicken-and-egg problem).
-* **18.2%** (2/11): Thấy các hội nhóm Facebook trường hiện tại đã đủ đáp ứng nhu cầu.
-* **18.2%** (2/11): Ngại tải thêm một ứng dụng mới vào máy vì đầy bộ nhớ.
-* **18.2%** (2/11): Bản thân rất hiếm khi phát sinh nhu cầu mua bán đồ cũ.
-
----
-
-### 1.3.9. Phân tích Phản hồi Mở & Đề xuất Ưu tiên từ Người dùng (Câu 21 & 22)
-* **Những điểm rủi ro nhất trong luồng thực tế (Câu 21):**
-  * *Giao dịch ngoài đời:* Lo ngại bị SCAM, bán sản phẩm giả/hỏng, bị lừa cọc, người mua/bán "bùng hẹn" hoặc hẹn ở nơi không an toàn.
-  * *Trải nghiệm chat:* Người bán phản hồi chậm do bận học, không nhận được thông báo tức thì.
-* **Tính năng/Cải tiến người dùng đề xuất ƯU TIÊN LÀM NHẤT trong MVP (Câu 22):**
-  1. **Cơ chế đánh giá độ uy tín sinh viên (Rating/Review & Tỷ lệ hoàn thành giao dịch):** Lặp lại nhiều nhất trong phản hồi mở. Sinh viên phản hồi: *"Dù đã xác thực email trường, vẫn rất dễ gặp tình trạng bùng hẹn hoặc bán đồ hỏng. Điểm uy tín hiển thị rõ ràng sẽ tạo động lực cư xử văn minh và an tâm chốt đơn"*.
-  2. **Bộ lọc vị trí theo KTX / Cơ sở trường & Ghim địa điểm hẹn gặp an toàn**.
-  3. **Phân loại danh mục rõ ràng và hiển thị chính xác tình trạng đồ đạc**.
-
----
-
-## 1.4. Mâu thuẫn Dữ liệu & Những Phát hiện Bất ngờ (Contradictory Findings)
-
-1. **Sự phụ thuộc vào Facebook Group dù gánh chịu vô số rủi ro:**
-   Mặc dù **71.4% người mua từng bị thợ buôn giả danh** và **57.1% mua phải hàng hỏng** trên Facebook, nhưng **81.8% vẫn chọn Facebook Group là kênh giao dịch chính**. Lý do không phải vì Facebook có trải nghiệm tốt, mà vì Facebook đã có sẵn mật độ người dùng và tin đăng cao.
-2. **Mong muốn uy tín cao nhưng ngại ma sát (Friction) khi xác thực:**
-   Sinh viên rất sợ lừa đảo và nick ảo, nhưng **36.4% đặt điều kiện ma sát xác thực OTP phải dưới 30 giây**, và **18.2% sẽ bỏ qua ngay nếu bắt buộc nhập email**. Điều này đòi hỏi ma sát onboarding phải được thiết kế tối giản nhất có thể.
-
----
-
-## 1.5. Giới hạn của Bằng chứng (Evidence Limitations)
-
-* **Kích thước mẫu tương đối nhỏ (n=11 mẫu hợp lệ):** Mẫu khảo sát mang tính chất khám phá ban đầu (Exploratory Research), chưa đại diện hoàn toàn cho tổng thể hàng chục nghìn sinh viên.
-* **Cơ cấu mẫu lệch về sinh viên năm cuối (72.7% năm 4):** Chưa phản ánh hết hành vi của tân sinh viên (năm 1, năm 2) – nhóm vốn có nhu cầu mua sắm đồ dùng phòng trọ đầu năm rất cao.
-* **Bằng chứng tự báo cáo (Self-reported Data):** Các câu hỏi về việc chuyển sang dùng app mới hay lựa chọn mua hàng 300m vs 8km là kịch bản giả định (Hypothetical Context), có thể có khoảng cách so với hành vi thực tế (Actual Behavioral Intent) khi ứng dụng ra mắt.
-
----
-
-## 1.6. Tác động đến Định hướng Sản phẩm (Project Implications)
-
-1. **Giải quyết triệt để rủi ro Cold-start (Thiếu tin đăng):** Phải có chiến lược Seed Data (ươm mầm nguồn cung) tại 1 KTX/Cơ sở cụ thể trước khi phát động truyền thông rộng rãi.
-2. **Tối ưu hóa UX Xác thực Email:** Luồng OTP gửi về email trường bắt buộc phải tự động, hoàn tất trong dưới 30 giây để không làm mất 36.4% nhóm người dùng nhạy cảm với ma sát.
-3. **Tập trung vào 2 danh mục cốt lõi:** Ưu tiên cấu trúc hiển thị và tìm kiếm cho **Đồ công nghệ / Phụ kiện máy tính** và **Đồ gia dụng phòng trọ / KTX**.
-4. **Bổ sung Tín hiệu Uy tín Đơn giản trong MVP:** Cần có cơ chế đánh giá (Rating/Review) hoặc hiển thị minh bạch thông tin trường/khoa để đáp ứng kỳ vọng về sự tin cậy.
-
----
-
-# 2. Evidence Evaluation & Product Decisions
-
-## 2.1. Khung Đánh giá & Tiêu chuẩn Ra Quyết định
-
-Dựa trên kết quả thực tế từ khảo sát, nhóm tiến hành đối chiếu bằng chứng thu được với **3 Giả định Quan trọng (Critical Assumptions A1, A2, A3)** đã đề ra trong *Evidence Plan*, từ đó đưa ra quyết định sản phẩm chính thức theo 4 cấp độ: **Keep (Giữ nguyên)**, **Revise (Điều chỉnh)**, **Reject (Loại bỏ)**, hoặc **Investigate Further (Nghiên cứu thêm)**.
-
----
-
-## 2.2. Đánh giá Bằng chứng & Quyết định cho Giả định A1 (Nhu cầu & Pain Points)
-
-### Giả định A1:
-> *"Sinh viên có nhu cầu mua hoặc bán đồ cũ lặp lại và gặp các pain point đủ rõ khi dùng những kênh hiện tại (Facebook Group/Marketplace/Chợ Tốt)."*
-
-| Hạng mục | Chi tiết Đánh giá từ Bằng chứng |
-| :--- | :--- |
-| **Bằng chứng Thu được (Findings)** | • **100%** đối tượng hợp lệ có nhu cầu mua/bán đồ cũ trong 1 năm qua (54.5% phát sinh định kỳ năm học, 18.2% theo học kỳ).<br>• **81.8%** đang dùng Facebook Group làm kênh chính nhưng gặp vô số pain point:<br>  - Người bán: **66.7%** bị nhắn xong im lặng (ghosting), **50.0%** bị trôi bài nhanh do spam, **50.0%** bị ép giá/bom hẹn.<br>  - Người mua: **71.4%** bị thợ buôn giả danh sinh viên, **57.1%** mua phải hàng lỗi/hỏng, **28.6%** từng bị lừa cọc. |
-| **Giới hạn còn lại (Limitations)** | Tần suất mua bán không diễn ra hàng ngày mà tập trung theo các mốc điểm rơi: dọn trọ, hè, đầu/cuối học kỳ và khi có nhu cầu lên đời thiết bị. |
-| **Quyết định Sản phẩm (Product Decision)** | **KEEP (GIỮ NGUYÊN)** |
-| **Sự Thay đổi Trực tiếp trong Dự án (What Changed)** | • Khẳng định tính đúng đắn của việc xây dựng một Marketplace chuyên biệt cho sinh viên.<br>• Tập trung cấu trúc hóa bài đăng để khắc phục triệt để tình trạng **tin trôi bài** và **mô tả mập mờ** trên Facebook.<br>• Tối ưu bộ lọc tìm kiếm theo 2 danh mục có nhu cầu cao nhất: **Đồ công nghệ/Phụ kiện** & **Đồ gia dụng phòng trọ/KTX**. |
-
----
-
-## 2.3. Đánh giá Bằng chứng & Quyết định cho Giả định A2 (Xác thực Email & Giao dịch Gần)
-
-### Giả định A2:
-> *"Xác thực bằng email trường và ưu tiên giao dịch trong cùng trường/KTX làm sinh viên cảm thấy tin cậy, thuận tiện hơn và chấp nhận được trong MVP."*
-
-| Hạng mục | Chi tiết Đánh giá từ Bằng chứng |
-| :--- | :--- |
-| **Bằng chứng Thu được (Findings)** | • **72.7%** sinh viên chấp nhận xác thực email trường (trong đó 36.4% yêu cầu OTP cực mượt dưới 30s). Tuy nhiên, có **18.2%** sẽ bỏ qua nếu bắt buộc nhập email ngay.<br>• **63.6%** sinh viên sẵn sàng trả **giá cao hơn 40.000 VNĐ** để mua món đồ ở KTX gần nhà (đi bộ 5 phút) thay vì đi xa 8 km.<br>• **90.9%** ủng hộ luồng MVP giao dịch trực tiếp (xem đồ trả tiền mặt/chuyển khoản) mà chưa cần thanh toán online. |
-| **Giới hạn còn lại (Limitations)** | Khảo sát cho thấy rủi ro "bùng hẹn" và "bán đồ hỏng" vẫn tồn tại ngay cả khi hai bên cùng là sinh viên. |
-| **Quyết định Sản phẩm (Product Decision)** | **REVISE (ĐIỀU CHỈNH)** |
-| **Sự Thay đổi Trực tiếp trong Dự án (What Changed)** | • **Điều chỉnh luồng Onboarding/Xác thực:** Cho phép người dùng duyệt tin trước (Guest mode); chỉ yêu cầu xác thực Email trường khi bắt buộc thực hiện hành động **Đăng tin** hoặc **Nhắn tin cho người bán** để tránh mất 18.2% người dùng nhạy cảm.<br>• **Tối ưu hiệu năng OTP:** Đảm bảo thời gian gửi mã OTP tự động qua Email trường `< 30` giây.<br>• **Bổ sung vào Lộ trình MVP/v1.1:** Thêm tính năng **Đánh giá độ uy tín (Rating/Review)** và hiển thị minh bạch thông tin Trường/Khoa của người dùng để củng cố niềm tin theo đúng đề xuất từ phản hồi mở. |
-
----
-
-## 2.4. Đánh giá Bằng chứng & Quyết định cho Giả định A3 (Rào cản Cài đặt & Cold-Start)
-
-### Giả định A3:
-> *"Sinh viên có khả năng dùng thử StudentMart nếu app có nguồn cung ban đầu và giải quyết đúng rào cản chính của họ."*
-
-| Hạng mục | Chi tiết Đánh giá từ Bằng chứng |
-| :--- | :--- |
-| **Bằng chứng Thu được (Findings)** | • **45.5%** sinh viên khẳng định rào cản LỚN NHẤT khiến họ không muốn cài app là **"Sợ app mới ít người đăng bán nên không có món đồ mình cần"** (Rủi ro Cold-Start áp đảo).<br>• **18.2%** ngại cài thêm app mới vì dung lượng máy đầy.<br>• **18.2%** cảm thấy các group Facebook hiện tại đã đủ đáp ứng. |
-| **Giới hạn còn lại (Limitations)** | Khảo sát chưa đo lường được tỷ lệ chuyển đổi (Conversion Rate) thực tế khi tung app ra thị trường. |
-| **Quyết định Sản phẩm (Product Decision)** | **REVISE (ĐIỀU CHỈNH)** |
-| **Sự Thay đổi Trực tiếp trong Dự án (What Changed)** | • **Thay đổi chiến lược Go-To-Market & Phạm vi Pilot:** Không mở rộng tràn lan mà thực hiện chiến lược **Hyper-local Seeding (Ươm mầm cục bộ)**. Tập trung nguồn lực seed tin đăng thật tại **1 Ký túc xá hoặc 1 Cơ sở đại học cụ thể** để đạt mật độ tin đăng tối thiểu trước khi mời người mua cài app.<br>• **Bổ sung công việc vào Project Plan:** Thêm Task *"Thu thập & Seed nguồn cung sản phẩm ban đầu cho giai đoạn Pilot"* vào Milestone M1/M2 trên GitHub Board.<br>• **Định hướng Kỹ thuật:** Thiết kế ứng dụng di động tối ưu dung lượng (Cực nhẹ, dưới 30MB) hoặc hỗ trợ trải nghiệm Web-App di động mượt mà để xóa bỏ rào cản "đầy bộ nhớ" (18.2%). |
-
----
-
-## 2.5. Ma trận Tổng hợp Quyết định Sản phẩm & Sự Thay đổi Trực tiếp trong Dự án (Traceability Matrix)
-
-Ma trận dưới đây thể hiện tính **truy xuất nguồn gốc (Traceability)** xuyên suốt từ Bằng chứng thực tế → Nhu cầu Người dùng → Quyết định Sản phẩm → Thay đổi Phạm vi MVP & User Stories.
-
-| Giả định | Bằng chứng Thực tế (CSV Evidence) | Quyết định | Thay đổi Trực tiếp trong Sản phẩm & Kế hoạch Dự án | User Story & Flow liên quan |
-| :--- | :--- | :--- | :--- | :--- |
-| **A1: Nhu cầu & Pain Points** | • 81.8% dùng FB nhưng 71.4% gặp thợ buôn, 66.7% bị ghosting, 57.1% mua đồ hỏng, 50% bị trôi tin. | **KEEP** | • Giữ định hướng Marketplace chuyên biệt.<br>• Cấu trúc hóa form đăng tin (có trạng thái, ảnh chi tiết, mô tả rõ ràng).<br>• Ưu tiên danh mục Công nghệ & Đồ gia dụng trọ. | **US-01, US-02, US-03, US-04, US-05** |
-| **A2: Xác thực & Giao dịch Gần** | • 72.7% chấp nhận OTP Email trường.<br>• 63.6% chấp nhận trả đắt hơn 40k để mua sát nhà (300m vs 8km).<br>• 90.9% chấp nhận gặp trực tiếp trả tiền mặt. | **REVISE** | • Tối ưu luồng OTP Email `< 30s`.<br>• Cho phép duyệt tin dạng Guest, chỉ bắt buộc OTP khi Đăng tin / Nhắn tin.<br>• Ưu tiên hiển thị bộ lọc theo KTX/Cơ sở trường.<br>• Bổ sung Rating/Review vào backlog MVP/v1.1. | **US-06, US-07, US-08**<br>*Critical User Flow 1 & 2* |
-| **A3: Cold-start & Rào cản Cài đặt** | • 45.5% sợ app ít tin đăng nên không cài.<br>• 18.2% ngại tải app do đầy bộ nhớ. | **REVISE** | • Chuyển chiến lược từ ra mắt đại trà sang **Hyper-local Pilot** tại 1 KTX/Trường cụ thể.<br>• Bổ sung Task "Seed nguồn cung tin đăng" trên GitHub Project Board.<br>• Tối ưu ứng dụng bộ nhớ nhẹ (`< 30MB`). | **Project Plan (Milestone M1/M2)**<br>*GitHub Backlog Task* |
+[Critical Assumptions](Critical-Assumptions) · [Evidence Plan](Evidence-Plan) · [Existing Solutions and Alternatives](Existing-Solutions-and-Alternatives) · [Evidence Evaluation](Evidence-Evaluation) · [Product Decisions](Product-Decisions)
