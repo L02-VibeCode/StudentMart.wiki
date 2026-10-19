@@ -229,8 +229,6 @@ Các dạng bằng chứng được phân biệt như sau:
 - [TASK-12 — Phỏng vấn bổ sung và kiểm tra cách hiểu verify](https://github.com/L02-VibeCode/StudentMart/issues/13).
 - [TASK-02 — Cập nhật đánh giá bằng chứng và quyết định](https://github.com/L02-VibeCode/StudentMart/issues/3).
 
-Số liệu tại trang này lấy theo ảnh tổng hợp V1. Thông tin “18 phản hồi” và các tỷ lệ riêng người mua/người bán trong bản tổng hợp trước chưa được sử dụng do chưa có dữ liệu nguồn để đối chiếu.
-
 ---
 
 [Critical Assumptions](Critical-Assumptions) · [Evidence Plan](Evidence-Plan) · [Existing Solutions and Alternatives](Existing-Solutions-and-Alternatives) · [Evidence Evaluation](Evidence-Evaluation) · [Product Decisions](Product-Decisions)
