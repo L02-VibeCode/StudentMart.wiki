@@ -4,6 +4,8 @@ StudentMart là marketplace đồ cũ dành cho sinh viên. Rủi ro lớn nhấ
 
 Nhóm sử dụng khảo sát sàng lọc và hành vi tự báo cáo để kiểm chứng ba giả định dưới đây. Toàn bộ câu hỏi được thu thập thông qua [Google Form khảo sát](https://forms.gle/sPy4KpHRhiewLGqE6).
 
+Khảo sát V1 có 13 phản hồi sàng lọc và 11 người tiếp tục. Các kết quả là tự báo cáo/ý định trong mẫu nhỏ, chưa phải hành vi sử dụng StudentMart. Mã E-SV1 được định nghĩa ở [User and Market Research](User-and-Market-Research). D1–D5 là quyết định phạm vi, không phải bằng chứng người dùng.
+
 ## Các giả định quan trọng
 
 | Mã | Giả định cần kiểm chứng | Quyết định có thể thay đổi |
