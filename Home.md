@@ -13,7 +13,7 @@ Chào mừng đến với tài liệu sản phẩm của StudentMart — nền t
 - [[Evidence Evaluation and Product Decisions]]
 - [[Business Canvas]]
 - [[MVP Scope, User Stories & User Flows]]
-- [[Project Foundation & Traceability]]
+- [[Project Foundation and Traceability]]
 - [[Project Plan]]
 
 ## Liên kết dự án
