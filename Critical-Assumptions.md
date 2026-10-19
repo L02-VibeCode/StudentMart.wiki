@@ -1,12 +1,12 @@
-## Mục tiêu nghiên cứu
+## Những điều nhóm cần làm rõ
+StudentMart hướng đến việc hỗ trợ sinh viên trong Làng Đại học ĐHQG TP.HCM mua, bán và trao đổi đồ cũ. Tuy nhiên, có nhu cầu mua bán đồ cũ chưa đồng nghĩa với việc sinh viên cần thêm một ứng dụng mới.
 
-StudentMart là marketplace đồ cũ dành cho sinh viên. Rủi ro lớn nhất không phải là xây được chức năng đăng bán hay tìm kiếm, mà là liệu sinh viên có lý do đủ mạnh để rời khỏi Facebook/Chợ Tốt, có tin tưởng một cộng đồng sinh viên được xác thực hay không, và liệu nền tảng mới có vượt qua được tình trạng ít người dùng ban đầu hay không.
+Facebook Group, Marketplace và Chợ Tốt đã là những lựa chọn quen thuộc. Trước khi phát triển sản phẩm, nhóm cần hiểu các kênh này đang đáp ứng tốt điều gì, còn khó khăn nào đáng giải quyết và StudentMart có thể tạo thêm giá trị ở đâu.
 
+## Các giả định quan trọng
 Nhóm sử dụng khảo sát sàng lọc và hành vi tự báo cáo để kiểm chứng ba giả định dưới đây. Toàn bộ câu hỏi được thu thập thông qua [Google Form khảo sát](https://forms.gle/sPy4KpHRhiewLGqE6).
 
 Khảo sát V1 có 13 phản hồi sàng lọc và 11 người tiếp tục. Các kết quả là tự báo cáo/ý định trong mẫu nhỏ, chưa phải hành vi sử dụng StudentMart. Mã E-SV1 được định nghĩa ở [User and Market Research](User-and-Market-Research). D1–D5 là quyết định phạm vi, không phải bằng chứng người dùng.
-
-## Các giả định quan trọng
 
 | Mã | Giả định cần kiểm chứng | Quyết định có thể thay đổi |
 | --- | --- | --- |
