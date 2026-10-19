@@ -26,11 +26,6 @@ Vấn đề thường thể hiện ở các điểm sau:
 | Quản trị viên | Xử lý tin vi phạm, báo cáo và khiếu nại về nội dung | Vận hành thử nghiệm cộng đồng |
 
 Một tài khoản có thể vừa mua vừa bán; không tách thành hai loại tài khoản cố định. Quản trị viên là vai trò vận hành, không phải khách hàng mục tiêu chính.
-
-## Bối cảnh sử dụng
-
-Nhu cầu mua bán đồ cũ thường xuất hiện khi sinh viên cần thay đổi chỗ ở, dọn phòng, mua sắm với ngân sách hạn chế hoặc không còn dùng một món đồ.
-
 Người dùng có thể chụp ảnh và đăng sản phẩm ngay tại phòng trọ hoặc ký túc xá. Người mua thường tìm kiếm sản phẩm trên điện thoại vào những khoảng thời gian ngắn, sau đó liên hệ trực tiếp với người bán để trao đổi về giá và địa điểm nhận hàng.
 
 ## Cách người dùng đang giải quyết
