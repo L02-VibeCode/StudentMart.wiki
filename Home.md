@@ -34,8 +34,8 @@ Người dùng tìm tin theo nhu cầu và khu vực, xem thông tin món đồ 
 | Thành phần | Đường dẫn |
 |---|---|
 | GitHub Organization | https://github.com/L02-VibeCode |
-| Repository | [CẦN ĐIỀN URL THẬT] |
-| GitHub Project | [CẦN ĐIỀN URL THẬT] |
+| Repository | https://github.com/L02-VibeCode/StudentMart |
+| GitHub Project | https://github.com/L02-VibeCode/StudentMart/projects |
 | Kế hoạch dự án | [Xem kế hoạch](13-Ke-hoach-du-an) |
 | Bằng chứng nghiên cứu | [Xem nhật ký bằng chứng](15-Nhat-ky-bang-chung) |
 | Nguồn tham khảo | [Xem danh sách nguồn](17-Nguon-tham-khao) |
