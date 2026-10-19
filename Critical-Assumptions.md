@@ -82,3 +82,4 @@ Các quyết định phạm vi hiện tại cần được phân biệt với k�
 - [TASK-02 — Cập nhật đánh giá bằng chứng và quyết định](https://github.com/L02-VibeCode/StudentMart/issues/3).
 
 ---
+[Evidence Plan](Evidence-Plan) · [User and Market Research](User-and-Market-Research) · [Evidence Evaluation](Evidence-Evaluation) · [Product Decisions](Product-Decisions)
