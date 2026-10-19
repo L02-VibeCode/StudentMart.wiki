@@ -17,14 +17,15 @@ Vấn đề thường thể hiện ở các điểm sau:
 
 ## Người dùng mục tiêu
 
-Người dùng chính của StudentMart là sinh viên đại học hoặc cao đẳng.
+| Nhóm người dùng | Nhu cầu dự kiến | Bối cảnh cần xác minh |
+|---|---|---|
+| Sinh viên cần mua | Tìm đồ còn phù hợp nhu cầu và ngân sách, có thể đi xem thuận tiện | Bắt đầu học kỳ, cần tài liệu hoặc thiết bị, bổ sung đồ dùng |
+| Sinh viên cần bán | Thanh lý đồ không còn sử dụng và tìm người quan tâm gần khu vực của mình | Chuyển chỗ ở, thay thiết bị, kết thúc môn học |
+| Sinh viên muốn trao đổi | Tìm người có món đồ phù hợp để đổi, có thể kèm bù chênh lệch do hai bên thỏa thuận | Đổi giáo trình, sách hoặc đồ dùng không còn phù hợp |
+| Sinh viên đăng tìm mua | Mô tả nhu cầu khi chưa tìm thấy tin bán phù hợp | Cần đúng phiên bản sách hoặc loại thiết bị |
+| Quản trị viên | Xử lý tin vi phạm, báo cáo và khiếu nại về nội dung | Vận hành thử nghiệm cộng đồng |
 
-Trong giai đoạn đầu, nhóm tập trung vào những sinh viên:
-
-- Đang chuyển trọ, chuyển trường hoặc kết thúc học kỳ.
-- Có đồ dùng không còn nhu cầu sử dụng và muốn bán lại.
-- Muốn mua đồ cũ để tiết kiệm chi phí.
-- Có nhu cầu giao dịch với người học cùng trường hoặc sống trong khu vực sinh viên gần nhau.
+Một tài khoản có thể vừa mua vừa bán; không tách thành hai loại tài khoản cố định. Quản trị viên là vai trò vận hành, không phải khách hàng mục tiêu chính.
 
 ## Bối cảnh sử dụng
 
