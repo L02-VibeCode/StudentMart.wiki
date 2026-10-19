@@ -20,4 +20,4 @@ Chào mừng đến với tài liệu sản phẩm của StudentMart — nền t
 
 - [Repository StudentMart](https://github.com/L02-VibeCode/StudentMart)
 - [GitHub Organization](https://github.com/L02-VibeCode)
-- Project Board: [https://github.com/orgs/L02-VibeCode/projects/1/views/2]
+- [Project Board](https://github.com/orgs/L02-VibeCode/projects/1/views/2)
