@@ -225,7 +225,6 @@ Các dạng bằng chứng được phân biệt như sau:
 ## 7. Nguồn và truy vết
 
 - [Google Form khảo sát StudentMart](https://forms.gle/sPy4KpHRhiewLGqE6).
-- [Evidence Register — Ảnh kết quả khảo sát V1](Evidence-Register).
 - [TASK-01 — Tổng hợp và phân tích khảo sát](https://github.com/L02-VibeCode/StudentMart/issues/2).
 - [TASK-12 — Phỏng vấn bổ sung và kiểm tra cách hiểu verify](https://github.com/L02-VibeCode/StudentMart/issues/13).
 - [TASK-02 — Cập nhật đánh giá bằng chứng và quyết định](https://github.com/L02-VibeCode/StudentMart/issues/3).
