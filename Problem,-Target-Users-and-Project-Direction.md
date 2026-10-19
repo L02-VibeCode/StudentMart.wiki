@@ -41,7 +41,9 @@ Những cách này đã giúp người dùng tiếp cận nhiều người, như
 
 ## Hướng giải pháp đề xuất
 
-StudentMart cung cấp một marketplace dành riêng cho sinh viên, nơi người bán có thể đăng ảnh, thông tin và giá của sản phẩm; người mua có thể tìm kiếm, lọc, xem chi tiết và liên hệ người bán.
+StudentMart tổ chức tin theo loại **bán / tìm mua / trao đổi**, danh mục và khu vực giao dịch. Người dùng có thể xem hồ sơ người đăng, liên hệ trong ứng dụng, báo cáo hoặc chặn người dùng khác. Xác thực email trường là tùy chọn nếu người dùng có địa chỉ phù hợp và nguồn lực triển khai khả thi.
+
+Mô hình là **C2C — giao dịch giữa các cá nhân**, vì các cá nhân giao dịch với nhau. Ứng dụng không sở hữu kho hàng và không đóng vai trò người bán. Đây không phải B2B. MVP không có giỏ hàng, thanh toán qua nền tảng, quản lý vận chuyển hoặc cơ chế giữ tiền.
 
 Hướng giải pháp tập trung vào:
 
@@ -50,6 +52,15 @@ Hướng giải pháp tập trung vào:
 - Khả năng xác thực tài khoản sinh viên để tăng độ tin cậy.
 - Luồng đăng bán và tìm kiếm đơn giản trên thiết bị mobile.
 
-## Phạm vi ban đầu
+**Giá trị đề xuất cần kiểm chứng:** giúp sinh viên tìm món đồ và đối tác giao dịch trong khu vực thuận tiện, với thông tin đủ rõ để chủ động quyết định liên hệ và gặp trực tiếp.
 
+## Phạm vi ban đầu
+| Ý tưởng ban đầu | Điều chỉnh đề xuất | Lý do |
+|---|---|---|
+| Ứng dụng giảm rủi ro lừa đảo | Hỗ trợ nhận biết thông tin và xử lý nội dung đáng ngờ | Chưa có bằng chứng về hiệu quả giảm lừa đảo; không kiểm soát thanh toán và chất lượng hàng |
+| Chứng nhận người bán | Nhãn “Đã xác thực email trường” và giải thích giới hạn | Kiểm tra quyền truy cập email không chứng nhận uy tín hoặc tình trạng hàng |
+| Phục vụ toàn bộ Làng Đại học ngay | Thử nghiệm một cộng đồng nhỏ trước | Cần đủ người bán và người mua trong cùng khu vực |
+| B2B | C2C | Hai bên giao dịch là cá nhân |
+
+Các điều chỉnh này là quyết định phạm vi và cách diễn đạt. Chúng không thay thế nghiên cứu người dùng.
 Nhóm chưa hướng đến việc xây dựng một marketplace lớn cho mọi đối tượng. Giai đoạn đầu sẽ tập trung vào một cộng đồng sinh viên hoặc một khu vực cụ thể để kiểm chứng nhu cầu, hành vi đăng bán và khả năng tạo đủ tin đăng cho người mua.
