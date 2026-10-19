@@ -5,19 +5,19 @@ Chào mừng đến với tài liệu sản phẩm của StudentMart — nền t
 
 ## Các trang tài liệu
 
-- [[Project Direction]]
+- [[Problem, Target Users and Project Direction]]
 - [[Mobile Product Rationale]]
 - [[Critical Assumptions and Evidence Plan]]
-- [[User and Market Research]]
+- [[User / Market Research and Evidence Quality]]
 - [[Existing Solutions and Alternatives]]
 - [[Evidence Evaluation and Product Decisions]]
 - [[Business Canvas]]
-- [[MVP Scope and Prioritization]]
-- [[User Stories and Critical User Flows]]
+- [[MVP Scope, User Stories & User Flows]]
+- [[Project Foundation & Traceability]]
 - [[Project Plan]]
 
 ## Liên kết dự án
 
 - [Repository StudentMart](https://github.com/L02-VibeCode/StudentMart)
 - [GitHub Organization](https://github.com/L02-VibeCode)
-- Project Board: sẽ cập nhật sau
+- Project Board: [https://github.com/orgs/L02-VibeCode/projects/1/views/2]
