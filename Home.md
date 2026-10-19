@@ -17,6 +17,26 @@ Người dùng tìm tin theo nhu cầu và khu vực, xem thông tin món đồ 
 | Nhóm | L02 |
 | Ngày cập nhật tài liệu | 14/10/2026 |
 
+## Thành viên và trách nhiệm
+
+| Họ tên | Mã số sinh viên | Vai trò |
+|---|---|---|
+| NGUYỄN GIA KHIÊM | 2211572 | Nhóm trưởng |
+| PHẠM TRƯƠNG QUÂN BẰNG | 2210300 | Thành viên |
+| LƯU VIỆT ĐỨC | 2310779 | Thành viên |
+| NGUYỄN MINH THÁI | 2313101 | Thành viên |
+| Nguyễn Thanh Tùng | 2449106 | Thành viên |
+
+## Liên kết dự án
+
+| Thành phần | Đường dẫn |
+|---|---|
+| GitHub Organization | https://github.com/L02-VibeCode |
+| Repository | https://github.com/L02-VibeCode/StudentMart |
+| GitHub Project | https://github.com/L02-VibeCode/StudentMart/projects |
+| Bằng chứng nghiên cứu | [Xem nhật ký bằng chứng](15-Nhat-ky-bang-chung) |
+| Nguồn tham khảo | [Xem danh sách nguồn](17-Nguon-tham-khao) |
+
 ## Các trang tài liệu
 
 - [[Problem, Target Users and Project Direction]]
@@ -28,14 +48,3 @@ Người dùng tìm tin theo nhu cầu và khu vực, xem thông tin món đồ 
 - [[Business Canvas]]
 - [[MVP Scope, User Stories & User Flows]]
 - [[Project Foundation and Traceability]]
-
-## Liên kết dự án
-
-| Thành phần | Đường dẫn |
-|---|---|
-| GitHub Organization | https://github.com/L02-VibeCode |
-| Repository | https://github.com/L02-VibeCode/StudentMart |
-| GitHub Project | https://github.com/L02-VibeCode/StudentMart/projects |
-| Kế hoạch dự án | [Xem kế hoạch](13-Ke-hoach-du-an) |
-| Bằng chứng nghiên cứu | [Xem nhật ký bằng chứng](15-Nhat-ky-bang-chung) |
-| Nguồn tham khảo | [Xem danh sách nguồn](17-Nguon-tham-khao) |
