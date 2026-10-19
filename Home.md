@@ -14,7 +14,6 @@ Chào mừng đến với tài liệu sản phẩm của StudentMart — nền t
 - [[Business Canvas]]
 - [[MVP Scope, User Stories & User Flows]]
 - [[Project Foundation and Traceability]]
-- [[Project Plan]]
 
 ## Liên kết dự án
 
