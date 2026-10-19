@@ -15,7 +15,7 @@ Người dùng tìm tin theo nhu cầu và khu vực, xem thông tin món đồ 
 | Giảng viên | Hoàng Lê Hải Thanh |
 | Môn học | Phát triển ứng dụng di động |
 | Nhóm | L02 |
-| Ngày cập nhật tài liệu | 14/10/2026 |
+| Ngày cập nhật tài liệu | 19/10/2026 |
 
 ## Thành viên và trách nhiệm
 
