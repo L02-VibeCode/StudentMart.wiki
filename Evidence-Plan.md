@@ -1,5 +1,3 @@
-# Evidence Plan — Kế hoạch thu thập bằng chứng
-
 ## 1. Mục tiêu nghiên cứu
 
 Kiểm chứng giả định A1:
