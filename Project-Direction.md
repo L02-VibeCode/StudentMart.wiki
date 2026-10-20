@@ -1,66 +1,110 @@
-## Tổng quan
+# Project Direction — Định hướng dự án
 
-StudentMart là ứng dụng mobile hỗ trợ sinh viên mua, bán và trao đổi đồ đã qua sử dụng trong cùng cộng đồng sinh viên.
+## 1. Tổng quan
 
-Định hướng ban đầu của dự án là tạo một nơi tập trung hơn cho các giao dịch đồ cũ của sinh viên, thay vì để tin đăng nằm rải rác trên nhiều group mạng xã hội hoặc nền tảng mua bán chung.
+StudentMart là ứng dụng di động kết nối sinh viên mua, bán và trao đổi đồ đã qua sử dụng trong Làng Đại học ĐHQG TP.HCM.
 
-## Vấn đề cần giải quyết
+Sản phẩm tổ chức tin đăng theo nhu cầu, danh mục và khu vực giao dịch, giúp người dùng tìm lựa chọn phù hợp và liên hệ trực tiếp với chủ tin. Hai bên tự thỏa thuận, kiểm tra hàng và thanh toán hoặc trao đổi ngoài ứng dụng.
 
-Sinh viên thường có những món đồ không còn sử dụng nhưng gặp khó khăn khi tìm người mua phù hợp. Ngược lại, nhiều sinh viên muốn mua đồ đã qua sử dụng với mức giá hợp lý nhưng phải mất thời gian tìm kiếm, kiểm tra độ phù hợp và liên hệ người bán qua nhiều kênh khác nhau.
+StudentMart hoạt động theo mô hình **C2C**, không sở hữu hàng hóa và không đóng vai trò người bán.
 
-Vấn đề thường thể hiện ở các điểm sau:
+## 2. Vấn đề trọng tâm
 
-- Tin đăng dễ bị trôi hoặc bị lẫn với nhiều nội dung không liên quan.
-- Người mua khó tìm được đồ phù hợp trong khu vực gần mình.
-- Việc giao dịch với người lạ có thể thiếu cảm giác tin cậy.
-- Người bán phải tự đăng tin và trả lời trên nhiều nền tảng khác nhau.
+**Khi phát sinh nhu cầu mua hoặc bán đồ cũ, sinh viên có thể mất công tìm tin, kiểm tra thông tin và xác định người giao dịch phù hợp trong khu vực thuận tiện.**
 
-## Người dùng mục tiêu
+Các khó khăn được ghi nhận trong khảo sát V1 gồm tin đăng bị trôi, liên hệ không được phản hồi và hàng không đúng mô tả. Tuy nhiên, chưa xác định được mức độ ảnh hưởng của các vấn đề này đến việc hoàn thành giao dịch.
 
-| Nhóm người dùng | Nhu cầu dự kiến | Bối cảnh cần xác minh |
+| Kết quả khảo sát | Hàm ý đối với định hướng |
+|---|---|
+| Q9: 9/11 chọn group Facebook làm kênh mua/bán chính. | Sản phẩm phải tạo thêm giá trị so với thói quen và cộng đồng đã có. |
+| Q10: 4/11 chọn tin bị trôi; 4/11 chọn hỏi rồi không phản hồi. | Cần tìm hiểu khả năng cải thiện việc tìm tin và duy trì trao đổi. |
+| Q4: 6/11 có nhu cầu khoảng mỗi năm; 3/11 rất hiếm; 2/11 mỗi học kỳ. | Ưu tiên hoàn thành nhu cầu khi phát sinh, không mặc định người dùng mở app hằng ngày. |
+| Q20: 5/11 lo ứng dụng mới ít tin đăng. | Nguồn cung phù hợp là điều kiện quan trọng khi tổ chức pilot. |
+
+Khảo sát có 13 phản hồi sàng lọc và 11 người tiếp tục. Kết quả mang tính khám phá ban đầu, chưa chứng minh sinh viên sẽ chuyển sang StudentMart.
+
+## 3. Người dùng mục tiêu
+
+| Đối tượng | Mục tiêu | Bối cảnh sử dụng |
 |---|---|---|
-| Sinh viên cần mua | Tìm đồ còn phù hợp nhu cầu và ngân sách, có thể đi xem thuận tiện | Bắt đầu học kỳ, cần tài liệu hoặc thiết bị, bổ sung đồ dùng |
-| Sinh viên cần bán | Thanh lý đồ không còn sử dụng và tìm người quan tâm gần khu vực của mình | Chuyển chỗ ở, thay thiết bị, kết thúc môn học |
-| Sinh viên muốn trao đổi | Tìm người có món đồ phù hợp để đổi, có thể kèm bù chênh lệch do hai bên thỏa thuận | Đổi giáo trình, sách hoặc đồ dùng không còn phù hợp |
-| Sinh viên đăng tìm mua | Mô tả nhu cầu khi chưa tìm thấy tin bán phù hợp | Cần đúng phiên bản sách hoặc loại thiết bị |
-| Quản trị viên | Xử lý tin vi phạm, báo cáo và khiếu nại về nội dung | Vận hành thử nghiệm cộng đồng |
+| Sinh viên cần bán | Thanh lý món đồ không còn sử dụng và tìm người quan tâm trong khu vực thuận tiện. | Nâng cấp thiết bị, chuyển trọ, trả KTX hoặc dọn đồ. |
+| Sinh viên cần mua | Tìm món đồ đáp ứng nhu cầu, ngân sách và điều kiện đi xem/nhận hàng. | Bổ sung thiết bị, giáo trình hoặc đồ dùng sinh hoạt. |
+| Sinh viên đăng tìm mua | Công khai nhu cầu khi chưa tìm được tin phù hợp. | Cần một loại thiết bị, phiên bản sách hoặc món đồ cụ thể. |
+| Sinh viên muốn trao đổi | Tìm người có nhu cầu đổi phù hợp với món đang có. | Thay đổi nhu cầu sử dụng sách, thiết bị hoặc đồ dùng. |
 
-Một tài khoản có thể vừa mua vừa bán; không tách thành hai loại tài khoản cố định. Quản trị viên là vai trò vận hành, không phải khách hàng mục tiêu chính.
-Người dùng có thể chụp ảnh và đăng sản phẩm ngay tại phòng trọ hoặc ký túc xá. Người mua thường tìm kiếm sản phẩm trên điện thoại vào những khoảng thời gian ngắn, sau đó liên hệ trực tiếp với người bán để trao đổi về giá và địa điểm nhận hàng.
+Một tài khoản có thể thực hiện tất cả các hoạt động trên. Người mua và người bán không phải hai loại tài khoản cố định.
 
-## Cách người dùng đang giải quyết
+Quản trị viên là vai trò vận hành, phụ trách xem xét báo cáo và xử lý nội dung hoặc tài khoản vi phạm.
 
-Các lựa chọn phổ biến hiện nay gồm:
+Nhu cầu sử dụng riêng tin tìm mua và trao đổi chưa được khảo sát xác nhận trực tiếp. Hai loại tin được giữ ở mức tối giản, sử dụng chung cơ chế đăng tin, tìm kiếm và chat.
 
+## 4. Bối cảnh sử dụng
+
+Hoạt động có thể bắt đầu ngay tại nơi đang có món đồ: chụp ảnh ở phòng trọ, lưu nội dung để đăng sau hoặc trả lời khi có người quan tâm.
+
+Người tìm đồ cần xem thông tin trong các phiên sử dụng ngắn và có thể quay lại hội thoại khi đi gặp. Ứng dụng cần hỗ trợ gián đoạn, lỗi mạng và việc từ chối quyền thông báo.
+
+Khảo sát Q13 ghi nhận 6/11 người chụp ảnh rồi đăng ngay và 3/11 lưu ảnh để đăng sau. Đây là căn cứ ban đầu cho luồng chụp/chọn ảnh và bản nháp, chưa chứng minh ứng dụng cài đặt vượt trội hơn mobile web.
+
+## 5. Các phương án hiện tại
+
+Những lựa chọn liên quan gồm:
+
+- Group Facebook của trường hoặc KTX.
 - Facebook Marketplace.
-- Group Facebook mua bán của trường hoặc khu vực.
 - Chợ Tốt.
-- Zalo, bạn bè hoặc người quen.
+- Zalo và nhóm lớp.
+- Hỏi trực tiếp bạn bè hoặc nhờ giới thiệu.
 
-Những cách này đã giúp người dùng tiếp cận nhiều người, nhưng chưa chắc phù hợp với bối cảnh giao dịch trong cộng đồng sinh viên. Nhóm cần tiếp tục nghiên cứu để xác định rõ những khó khăn thực tế mà người dùng gặp phải khi sử dụng các lựa chọn này.
+Các phương án này đã hỗ trợ tìm tin và liên hệ, đồng thời có lợi thế về thói quen hoặc quan hệ sẵn có. StudentMart cần kiểm chứng lợi ích bổ sung trong một nhu cầu cụ thể thay vì mặc định mọi kênh hiện tại đều không đáp ứng tốt.
 
-## Hướng giải pháp đề xuất
+Phân tích chi tiết tại [Existing Solutions and Alternatives](Existing-Solutions-and-Alternatives).
 
-StudentMart tổ chức tin theo loại **bán / tìm mua / trao đổi**, danh mục và khu vực giao dịch. Người dùng có thể xem hồ sơ người đăng, liên hệ trong ứng dụng, báo cáo hoặc chặn người dùng khác. Xác thực email trường là tùy chọn nếu người dùng có địa chỉ phù hợp và nguồn lực triển khai khả thi.
+## 6. Hướng giải pháp
 
-Mô hình là **C2C — giao dịch giữa các cá nhân**, vì các cá nhân giao dịch với nhau. Ứng dụng không sở hữu kho hàng và không đóng vai trò người bán. Đây không phải B2B. MVP không có giỏ hàng, thanh toán qua nền tảng, quản lý vận chuyển hoặc cơ chế giữ tiền.
+StudentMart tập trung vào một chuỗi giá trị:
 
-Hướng giải pháp tập trung vào:
+**Đăng tin → tìm/lọc → xem chi tiết → liên hệ → tự giao dịch trực tiếp → cập nhật trạng thái tin.**
 
-- Các danh mục sản phẩm phù hợp với nhu cầu sinh viên.
-- Giao dịch trong cùng trường hoặc khu vực gần nhau.
-- Khả năng xác thực tài khoản sinh viên để tăng độ tin cậy.
-- Luồng đăng bán và tìm kiếm đơn giản trên thiết bị mobile.
+Các thành phần chính:
 
-**Giá trị đề xuất cần kiểm chứng:** giúp sinh viên tìm món đồ và đối tác giao dịch trong khu vực thuận tiện, với thông tin đủ rõ để chủ động quyết định liên hệ và gặp trực tiếp.
+- Tin Bán/Tìm mua/Trao đổi có thông tin phù hợp với từng loại.
+- Tìm kiếm và lọc theo danh mục, khu vực, loại tin và giá khi áp dụng.
+- Hồ sơ chủ tin và trạng thái tin rõ ràng.
+- Chat văn bản gắn với tin đăng.
+- Push tin nhắn trong MVP đầu tiên.
+- Xác thực email trường tùy chọn.
+- Báo cáo, chặn và quản trị tối thiểu.
 
-## Phạm vi ban đầu
-| Ý tưởng ban đầu | Điều chỉnh đề xuất | Lý do |
-|---|---|---|
-| Ứng dụng giảm rủi ro lừa đảo | Hỗ trợ nhận biết thông tin và xử lý nội dung đáng ngờ | Chưa có bằng chứng về hiệu quả giảm lừa đảo; không kiểm soát thanh toán và chất lượng hàng |
-| Chứng nhận người bán | Nhãn “Đã xác thực email trường” và giải thích giới hạn | Kiểm tra quyền truy cập email không chứng nhận uy tín hoặc tình trạng hàng |
-| Phục vụ toàn bộ Làng Đại học ngay | Thử nghiệm một cộng đồng nhỏ trước | Cần đủ người bán và người mua trong cùng khu vực |
-| B2B | C2C | Hai bên giao dịch là cá nhân |
+**Giá trị đề xuất cần kiểm chứng:** giúp sinh viên tìm tin phù hợp và kết nối với người giao dịch trong khu vực thuận tiện, với thông tin đủ rõ để chủ động quyết định liên hệ.
 
-Các điều chỉnh này là quyết định phạm vi và cách diễn đạt. Chúng không thay thế nghiên cứu người dùng.
-Nhóm chưa hướng đến việc xây dựng một marketplace lớn cho mọi đối tượng. Giai đoạn đầu sẽ tập trung vào một cộng đồng sinh viên hoặc một khu vực cụ thể để kiểm chứng nhu cầu, hành vi đăng bán và khả năng tạo đủ tin đăng cho người mua.
+## 7. Phạm vi và giới hạn
+
+| Nội dung | Định hướng |
+|---|---|
+| Địa bàn | Làng Đại học ĐHQG TP.HCM; pilot tại một cụm trường/KTX/khu trọ. |
+| Nguồn hàng ban đầu | Ưu tiên tiếp cận tin công nghệ/phụ kiện và gia dụng theo tín hiệu khảo sát; vẫn giữ sách/giáo trình. |
+| Xác thực | Chức năng verify email trường có trong MVP; người dùng được bỏ qua và vẫn đăng tin, chat. |
+| Ý nghĩa nhãn verify | Xác nhận quyền truy cập email trường được hỗ trợ tại thời điểm xác thực; không bảo đảm danh tính sinh viên hiện tại, chất lượng hàng hoặc sự trung thực. |
+| Thông báo | Push tin nhắn bắt buộc được triển khai; quyền nhận thông báo do người dùng lựa chọn. |
+| Khu vực giao dịch | Chọn thủ công; không bắt buộc GPS hoặc theo dõi vị trí. |
+| Giao dịch | Hai bên tự thỏa thuận, gặp, kiểm tra hàng và thanh toán hoặc đổi đồ. |
+| Ngoài phạm vi | Giỏ hàng, thanh toán/giữ tiền trung gian, giao vận, ghép trao đổi tự động và hệ thống đánh giá phức tạp. |
+
+## 8. Điều cần kiểm chứng tiếp
+
+A1 là giả định ưu tiên: khó khăn tìm tin và người giao dịch phù hợp có đủ đáng kể để cần một giải pháp bổ sung hay không.
+
+Hướng sản phẩm có thể thay đổi khi:
+
+- Khó khăn thực tế tập trung vào một nhóm hàng hoặc tình huống hẹp hơn.
+- Các kênh hiện tại đã đáp ứng tốt và lợi ích bổ sung chưa đủ rõ.
+- Người dùng không đánh giá cao verify hoặc hiểu sai ý nghĩa nhãn.
+- Không tuyển được nguồn tin và người có nhu cầu trong cùng khu vực.
+- Có tin phù hợp nhưng người dùng vẫn không muốn thử ứng dụng.
+
+Tiến độ sản phẩm được đánh giá qua khả năng hoàn thành tác vụ và phản hồi thực tế, không chỉ qua số chức năng được triển khai.
+
+---
+
+[Mobile Product Rationale](Mobile-Product-Rationale) · [Critical Assumptions](Critical-Assumptions) · [User and Market Research](User-and-Market-Research) · [MVP Scope](MVP-Scope)
