@@ -1,84 +1,75 @@
-# Mobile Product Rationale — Lý do chọn ứng dụng di động
+# Mobile Product Rationale — Lý do lựa chọn ứng dụng di động
 
-## 1. Vì sao StudentMart phù hợp với mobile?
+## 1. Nhiệm vụ và bối cảnh sử dụng
 
-StudentMart hỗ trợ sinh viên mua bán, tìm mua và trao đổi đồ cũ trong Làng Đại học ĐHQG TP.HCM. Nhóm lựa chọn ứng dụng di động vì chuỗi nhiệm vụ dự kiến gắn với món đồ và bối cảnh di chuyển: chụp ảnh tại phòng trọ hoặc ký túc xá, đăng tin, tìm sản phẩm trong thời gian rảnh và tiếp tục trao đổi trước khi gặp trực tiếp.
+StudentMart hỗ trợ sinh viên trong Làng Đại học ĐHQG TP.HCM đăng tin đồ cũ, tìm đối tác phù hợp và liên hệ để tự thỏa thuận giao dịch.
 
-Giá trị dự kiến của mobile là giúp người dùng thực hiện chuỗi nhiệm vụ này trên cùng một thiết bị cá nhân:
+Các tác vụ thường gắn với món đồ và địa điểm thực tế: chụp ảnh tại phòng trọ, tìm đồ trong thời gian rảnh, trả lời người quan tâm và xem lại hội thoại khi đi gặp.
 
-**Chụp ảnh → Đăng tin → Tìm kiếm → Liên hệ → Xem lại thông tin khi gặp.**
+Khảo sát V1 ghi nhận:
 
-Tuy nhiên, sự phù hợp của thiết bị chưa đủ chứng minh sinh viên sẽ cài một ứng dụng mới. Nhóm cần kiểm chứng lợi ích này so với website và các kênh người dùng đang sử dụng.
+- Q13: 6/11 chụp ảnh rồi đăng ngay; 3/11 lưu ảnh để đăng sau.
+- Q14: 10/11 sử dụng Messenger để trao đổi về giao dịch.
+- Q15: 6/11 thường phản hồi dưới 15 phút; 4/11 sau vài giờ; 1/11 cuối ngày.
 
-## 2. Liên hệ nhiệm vụ, bối cảnh và khả năng của mobile
+Các kết quả gợi ý sự phù hợp của thiết bị cá nhân luôn sẵn có. Tuy nhiên, chúng chưa chứng minh người dùng cần cài một ứng dụng riêng thay vì tiếp tục dùng kênh hiện tại hoặc mobile web.
 
-| Nhiệm vụ | Bối cảnh dự kiến | Mobile hỗ trợ thế nào? | Lựa chọn trong MVP |
-|---|---|---|---|
-| Đăng bán hoặc trao đổi món đồ | Người dùng ở phòng trọ/KTX và có món đồ bên cạnh | Chụp ảnh, nhập thông tin và đăng tin trên cùng thiết bị | Biểu mẫu ngắn; hỗ trợ camera và chọn ảnh có sẵn |
-| Đăng tìm mua, duyệt và tìm tin | Người dùng tranh thủ thời gian giữa lịch học và sinh hoạt | Tiếp cận nhanh danh sách, bộ lọc và chi tiết tin | Tìm theo từ khóa, loại tin, danh mục, giá và khu vực |
-| Chọn khu vực giao dịch | Hai bên muốn gặp tại nơi thuận tiện trong Làng Đại học | Gắn tin với bối cảnh địa điểm quen thuộc | Chọn khu vực thủ công; không bắt buộc GPS hoặc công khai vị trí chính xác |
-| Tiếp tục trao đổi | Người dùng không liên tục mở ứng dụng khi chờ phản hồi | Push notification giúp nhận biết tin nhắn mới và quay lại hội thoại | **Push notification cho tin nhắn có trong phiên bản đầu**, kèm hộp thư và trạng thái chưa đọc |
-| Xem lại thông tin trước buổi gặp | Người dùng đang di chuyển hoặc chuẩn bị kiểm tra món đồ | Mang theo thông tin tin đăng và hội thoại trên thiết bị cá nhân | Truy cập lại tin và chat; hai bên tự thỏa thuận việc gặp |
-| Soạn tin khi mạng gián đoạn | Kết nối chập chờn trong lúc nhập nội dung hoặc tải ảnh | Lưu tạm nội dung để tiếp tục thao tác | Giữ bản nháp, báo lỗi và cho thử lại; chỉ báo đăng thành công sau xác nhận từ máy chủ |
+## 2. Vai trò của mobile
 
-Các bối cảnh trên là giả thuyết sản phẩm cần kiểm tra bằng nghiên cứu người dùng. Nhóm không giả định sinh viên mua bán đồ cũ hằng ngày; các phiên tương tác có thể tập trung trong thời gian có nhu cầu tìm đồ, thanh lý hoặc đang trao đổi.
-
-## 3. Giới hạn của mobile và cách xử lý
-
-| Giới hạn | Cách xử lý trong MVP |
-|---|---|
-| Cài ứng dụng và tạo tài khoản làm tăng công sức ban đầu | Giữ luồng tham gia ngắn; xác thực email trường là tùy chọn; nghiên cứu mức sẵn sàng cài app |
-| Người dùng có thể từ chối quyền camera | Cho phép chọn ảnh có sẵn; không chặn toàn bộ ứng dụng |
-| Người dùng có thể từ chối quyền nhận thông báo | Chat và hộp thư vẫn hoạt động; hiển thị tin chưa đọc khi mở ứng dụng |
-| Push notification có thể chậm hoặc không đến | Không dùng push làm nguồn dữ liệu duy nhất; tin nhắn được lưu và đọc lại trong hội thoại |
-| Màn hình nhỏ và thao tác dễ bị gián đoạn | Ưu tiên thông tin chính, biểu mẫu ngắn và lưu bản nháp |
-| Kết nối không ổn định | Phân biệt đang gửi, gửi thành công và gửi lỗi; thử lại không tạo tin trùng |
-| Thông tin vị trí và nội dung cá nhân cần được bảo vệ | Chỉ chọn khu vực trong phạm vi phục vụ; nội dung push tối thiểu; kiểm tra quyền khi mở hội thoại |
-
-Lưu bản nháp không có nghĩa toàn bộ ứng dụng hoạt động offline. Đăng tin, tìm dữ liệu mới và gửi tin nhắn vẫn cần kết nối với máy chủ.
-
-**Bắt buộc triển khai push notification không đồng nghĩa bắt buộc người dùng cấp quyền nhận thông báo.** Người từ chối quyền vẫn sử dụng được các chức năng cốt lõi.
-
-## 4. Cân nhắc các phương án thay thế
-
-| Phương án | Điểm phù hợp | Hạn chế hoặc câu hỏi cần kiểm chứng | Vai trò trong quyết định |
-|---|---|---|---|
-| **Ứng dụng di động** | Kết nối chuỗi chụp ảnh, đăng tin, nhận phản hồi và tiếp tục trao đổi trên thiết bị cá nhân | Có đủ lợi ích để người dùng chấp nhận cài đặt và cấp quyền không? | Nền tảng được chọn cho MVP |
-| **Website có giao diện thích ứng** | Mở trực tiếp từ liên kết; sử dụng trên điện thoại; giảm rào cản cài đặt | Trải nghiệm đăng tin, quay lại hội thoại và nhận phản hồi có đáp ứng tương đương không? | Phương án đối chiếu quan trọng; có thể phù hợp hơn nếu nhu cầu sử dụng thưa |
-| **Website trên máy tính** | Phù hợp thao tác dài, tổng hợp dữ liệu và quản trị | Kém thuận tiện hơn khi cần chụp món đồ hoặc đang di chuyển đến điểm gặp | Có thể phục vụ quản trị ở giai đoạn sau |
-| **Facebook, Zalo và các kênh hiện có** | Có sẵn cộng đồng và thói quen sử dụng | Người dùng còn gặp khó khăn đáng kể nào về tìm tin, thông tin sản phẩm hoặc khu vực giao dịch? | Phương án thay thế thực tế mà StudentMart cần chứng minh giá trị bổ sung |
-
-Mobile web cũng có thể hỗ trợ chọn hoặc chụp ảnh trên điện thoại. Vì vậy, nhóm không xem camera, chat hay thông báo là lợi thế độc quyền của ứng dụng mobile.
-
-Lý do lựa chọn nằm ở mức thuận tiện của **toàn bộ chuỗi nhiệm vụ** trong bối cảnh sinh viên, so với công sức cài đặt và chuyển sang nền tảng mới. Nhóm không bổ sung GPS, cảm biến hoặc các tính năng khác chỉ để tạo lý do sử dụng mobile.
-
-## 5. Quyết định hiện tại
-
-Nhóm chọn mobile cho MVP vì thiết bị cá nhân phù hợp dự kiến với việc:
-
-- Tạo tin tại nơi có món đồ.
-- Tìm kiếm và trao đổi trong các phiên sử dụng ngắn.
-- Nhận biết phản hồi khi không mở ứng dụng.
-- Xem lại thông tin và hội thoại khi chuẩn bị gặp trực tiếp.
-
-Các lựa chọn phạm vi liên quan:
-
-- **Push notification cho tin nhắn:** triển khai ngay trong phiên bản đầu.
-- **Khu vực giao dịch:** chọn thủ công trong Làng Đại học ĐHQG TP.HCM; chưa cần GPS.
-- **Xác thực email trường:** tùy chọn; không là điều kiện sử dụng các chức năng chính.
-- **Thanh toán và giao nhận:** hai bên tự thực hiện ngoài ứng dụng.
-
-Đây là quyết định sản phẩm hiện tại, chưa phải kết luận rằng mobile chắc chắn tốt hơn mọi phương án thay thế.
-
-## 6. Kế hoạch kiểm chứng
-
-| Phương pháp | Nội dung cần kiểm chứng | Ảnh hưởng tới quyết định |
+| Vai trò | Đặc điểm | Đánh giá đối với StudentMart |
 |---|---|---|
-| Phỏng vấn về trải nghiệm gần nhất | Thiết bị và kênh sinh viên đã dùng; cách chụp, đăng ảnh; việc chờ phản hồi và các bước gây bất tiện | Xác định nhiệm vụ nào thực sự được mobile hỗ trợ tốt hơn |
-| Thử nghiệm tác vụ | Khả năng tạo tin, tìm món phù hợp và quay lại hội thoại; ghi nhận lỗi, công sức và phản hồi | Điều chỉnh biểu mẫu, bộ lọc và luồng liên hệ |
-| Pilot trong cộng đồng nhỏ | Mức sẵn sàng cài app khi có nhu cầu thật, hành vi quay lại và trải nghiệm notification | Đánh giá lợi ích có đủ để vượt rào cản cài đặt và chuyển nền tảng hay không |
-| Kiểm thử trên thiết bị thật | Camera, quyền thông báo, nhận và mở push, lỗi mạng và khôi phục bản nháp | Xác nhận tính khả thi kỹ thuật; không dùng thay bằng chứng về nhu cầu |
+| **Companion** | Hỗ trợ một phần hoạt động của sản phẩm chính trên nền tảng khác. | Chưa phù hợp với định hướng hiện tại vì mobile dự kiến cung cấp toàn bộ luồng đăng, tìm và liên hệ. |
+| **Extension** | Cải thiện khả năng tiếp cận và tương tác trong bối cảnh di động; giá trị cốt lõi vẫn có thể được cung cấp trên web. | Phù hợp nhất với StudentMart ở thời điểm hiện tại. |
+| **Essential** | Hoạt động cốt lõi phụ thuộc đáng kể vào khả năng hoặc môi trường thực thi của điện thoại. | Chưa có căn cứ: StudentMart không cần theo dõi vị trí liên tục hoặc cảm biến để hoàn thành giao dịch. |
 
-Nhóm phân biệt **ý định sử dụng** với **hành vi thực tế**, đồng thời phân biệt **kiểm thử chức năng** với **kiểm chứng giá trị sản phẩm**.
+StudentMart được xem là **Extension về vai trò nền tảng**: mobile giúp thực hiện chuỗi chụp ảnh → đăng tin → trao đổi → mang theo thông tin khi gặp thuận tiện hơn. Cách phân loại này không hàm ý StudentMart đã có website hoặc phải xây website trước.
 
-Nếu website hoặc kênh hiện có đáp ứng nhiệm vụ tương đương với ít công sức hơn, nhóm sẽ ghi nhận kết quả và điều chỉnh phạm vi hoặc cách tiếp cận sản phẩm. Lựa chọn mobile phải được giải thích bằng lợi ích đối với nhiệm vụ và bối cảnh người dùng, không dựa vào tên môn học.
+## 3. Giá trị và chi phí của mobile
+
+| Nhiệm vụ / bối cảnh | Giá trị của mobile | Giới hạn và lựa chọn thiết kế |
+|---|---|---|
+| Đăng món đồ đang có bên cạnh | Chụp/chọn ảnh và nhập thông tin trên cùng thiết bị. | Biểu mẫu ngắn; không bắt buộc dùng camera nếu có ảnh sẵn. |
+| Tìm tin trong phiên sử dụng ngắn | Truy cập nhanh, lọc theo nhu cầu và khu vực. | Màn hình nhỏ; chỉ giữ bộ lọc cốt lõi và thông tin cần cho quyết định hiện tại. |
+| Tiếp tục trao đổi khi app không mở | Push hỗ trợ nhận biết tin nhắn mới. | Phụ thuộc quyền người dùng và hệ điều hành; hộp thư vẫn hoạt động khi từ chối thông báo. |
+| Bị gián đoạn hoặc mất mạng | Có thể tiếp tục từ nội dung đang nhập. | Giữ bản nháp, thể hiện trạng thái gửi và cho thử lại; không báo thành công khi chưa được xác nhận. |
+| Chọn nơi giao dịch thuận tiện | Điện thoại được mang theo khi di chuyển và gặp mặt. | Chọn khu vực thủ công; không thu vị trí chính xác khi chưa cần. |
+
+Camera, chọn ảnh và thông báo không được xem là khả năng độc quyền của native app. Lợi thế cần đánh giá nằm ở trải nghiệm tổng thể và chi phí sử dụng trong bối cảnh cụ thể.
+
+## 4. So sánh phương án nền tảng
+
+| Phương án | Điểm phù hợp | Đánh đổi |
+|---|---|---|
+| Ứng dụng mobile cài đặt | Hỗ trợ chuỗi tác vụ trên thiết bị cá nhân, tiếp tục hội thoại và quản lý trạng thái ứng dụng. | Cần cài đặt, cấp quyền, kiểm thử thiết bị và chuẩn bị phát hành. |
+| Website thích ứng / Web-PWA | Truy cập từ liên kết, có thể phục vụ đăng tin, tìm kiếm và chat trên điện thoại. | Cần đánh giá khả năng tích hợp thiết bị, thông báo và trải nghiệm quay lại trên môi trường mục tiêu. |
+| Website desktop | Phù hợp thao tác dài, quản lý nhiều tin hoặc công việc quản trị. | Kém thuận tiện hơn khi chụp món đồ hoặc xem hội thoại trong lúc đi gặp. |
+| Tiếp tục dùng Facebook/Messenger | Đã có thói quen và cộng đồng trong mẫu khảo sát. | StudentMart cần chứng minh lợi ích bổ sung đủ rõ để người dùng chấp nhận thêm một nền tảng. |
+
+Mobile web vẫn là phương án đối chứng hợp lý. Không coi mọi website là trải nghiệm trên máy tính hoặc mặc định người dùng web phải chuyển ảnh giữa hai thiết bị.
+
+## 5. Mô hình phát triển dự kiến
+
+**Cross-platform với React Native và Expo** là phương án dự kiến để chuyển sang thiết kế và thử nghiệm kỹ thuật, phù hợp với công cụ thực hành được sử dụng trong môn học.
+
+Lựa chọn này nhằm tập trung vào một luồng sản phẩm thống nhất và hạn chế việc duy trì hai ứng dụng native riêng biệt. Đây là lựa chọn triển khai, không phải bằng chứng rằng mobile tạo giá trị cho người dùng.
+
+Trước khi chốt kỹ thuật cần kiểm tra:
+
+- Chụp/chọn ảnh và xử lý tải ảnh thất bại.
+- Push trên thiết bị thật, quyền thông báo và mở đúng hội thoại.
+- Lưu và khôi phục nội dung khi ứng dụng bị gián đoạn.
+- Tạo bản cài đặt và kiểm thử trên thiết bị mục tiêu.
+
+Phạm vi hệ điều hành phát hành cần phù hợp với thiết bị và khả năng kiểm thử thực tế; không mặc định hỗ trợ đầy đủ Android và iOS chỉ vì sử dụng cross-platform.
+
+## 6. Giả định lớn nhất còn cần kiểm chứng
+
+> Lợi ích của việc đăng, tìm và tiếp tục trao đổi trên StudentMart đủ rõ để sinh viên chấp nhận cài thêm ứng dụng thay vì sử dụng mobile web hoặc các kênh quen thuộc.
+
+Q20 ghi nhận 2/11 người thấy Facebook đã đủ, 2/11 ngại tải vì đầy bộ nhớ và 2/11 ít có nhu cầu. Vì vậy, lựa chọn mobile vẫn cần được đánh giá qua tác vụ và hành vi dùng thử.
+
+Bằng chứng cần thu gồm khả năng hoàn thành tác vụ, lý do bỏ dở, mức sẵn sàng cài đặt khi có tin phù hợp và việc quay lại khi phát sinh nhu cầu mới.
+
+---
+
+[Project Direction](Project-Direction) · [User and Market Research](User-and-Market-Research) · [MVP Scope](MVP-Scope)
