@@ -49,7 +49,7 @@ Người dùng tìm tin theo nhu cầu và khu vực, xem thông tin món đồ 
 - [[Product Decisions]]
 - [[Business Canvas]]
 - [[Impact–Effort Matrix]]
-- [[MVP Scope]]
+- [[MVP Scope and Prioritization]]
 - [[User Stories]]
 - [[Critical User Flows]]
 - [[Project Plan]]
