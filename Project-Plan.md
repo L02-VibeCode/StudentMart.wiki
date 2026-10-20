@@ -19,11 +19,11 @@ Mỗi Issue đang được cam kết thực hiện cần có một người ch�
 
 | Vai trò | Trách nhiệm | GitHub username |
 |---|---|---|
-| Điều phối và tài liệu | Kế hoạch, milestone, Project, liên kết Wiki và tiến độ. | [Cần điền] |
-| Nghiên cứu và sản phẩm | Thu thập, phân tích evidence, quyết định phạm vi và chuẩn bị pilot. | [Cần điền] |
-| Thiết kế tương tác và mobile | User flow, giao diện, trạng thái ứng dụng và tích hợp trên thiết bị. | [Cần điền] |
-| Backend và dữ liệu | Tài khoản, phân quyền, tin đăng, chat, email và gửi push. | [Cần điền] |
-| Kiểm thử và đánh giá | Tiêu chí nghiệm thu, kiểm thử luồng, dữ liệu đo và kết quả pilot. | [Cần điền] |
+| Điều phối và tài liệu | Kế hoạch, milestone, Project, liên kết Wiki và tiến độ. | [Updating] |
+| Nghiên cứu và sản phẩm | Thu thập, phân tích evidence, quyết định phạm vi và chuẩn bị pilot. | [Updating] |
+| Thiết kế tương tác và mobile | User flow, giao diện, trạng thái ứng dụng và tích hợp trên thiết bị. | [Updating] |
+| Backend và dữ liệu | Tài khoản, phân quyền, tin đăng, chat, email và gửi push. | [Updating] |
+| Kiểm thử và đánh giá | Tiêu chí nghiệm thu, kiểm thử luồng, dữ liệu đo và kết quả pilot. | [Updating] |
 
 Assignee thực tế được gán trên GitHub Project. Vai trò trong bảng không thay thế việc phân công cho tài khoản cụ thể.
 
@@ -33,9 +33,9 @@ M1–M3 là các mốc quản lý nội bộ của dự án.
 
 | Milestone | Mục tiêu | Đầu ra và điều kiện hoàn thành | Hạn |
 |---|---|---|---|
-| **M1 — Nghiên cứu và nền tảng** | Xác định vấn đề, đánh giá evidence và chốt phạm vi chuyển sang thiết kế. | Wiki có đủ nội dung, số liệu được đối chiếu, giả định và quyết định rõ ràng; Project có công việc thực tế, phân công và liên kết truy vết. Các nghiên cứu chưa thực hiện được ghi đúng trạng thái. | [Cần điền] |
-| **M2 — Thiết kế, triển khai và nghiệm thu MVP** | Hoàn thành chuỗi đăng tin → tìm tin → chat → cập nhật trạng thái. | Có bản cài đặt thử; verify tùy chọn, push tin nhắn và các chức năng hỗ trợ hoạt động theo phạm vi; các lỗi chặn luồng chính được xử lý. | [Cần điền] |
-| **M3 — Pilot và điều chỉnh** | Quan sát sử dụng với người và tin đăng thật. | Có nhật ký pilot, kết quả, giới hạn và quyết định giữ/điều chỉnh sản phẩm; backlog được cập nhật. | [Cần điền] |
+| **M1 — Nghiên cứu và nền tảng** | Xác định vấn đề, đánh giá evidence và chốt phạm vi chuyển sang thiết kế. | Wiki có đủ nội dung, số liệu được đối chiếu, giả định và quyết định rõ ràng; Project có công việc thực tế, phân công và liên kết truy vết. Các nghiên cứu chưa thực hiện được ghi đúng trạng thái. | [Updating] |
+| **M2 — Thiết kế, triển khai và nghiệm thu MVP** | Hoàn thành chuỗi đăng tin → tìm tin → chat → cập nhật trạng thái. | Có bản cài đặt thử; verify tùy chọn, push tin nhắn và các chức năng hỗ trợ hoạt động theo phạm vi; các lỗi chặn luồng chính được xử lý. | [Updating] |
+| **M3 — Pilot và điều chỉnh** | Quan sát sử dụng với người và tin đăng thật. | Có nhật ký pilot, kết quả, giới hạn và quyết định giữ/điều chỉnh sản phẩm; backlog được cập nhật. | [Updating] |
 
 Ngày bắt đầu và hạn từng task được chốt theo lịch học, năng lực thành viên và các phụ thuộc. Ngày công ước lượng không được dùng thay cho ngày hoàn thành dự kiến.
 
