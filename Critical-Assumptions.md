@@ -6,7 +6,13 @@ Facebook Group, Marketplace và Chợ Tốt đã là những lựa chọn quen t
 ## Các giả định quan trọng
 Nhóm sử dụng khảo sát sàng lọc và hành vi tự báo cáo để kiểm chứng ba giả định dưới đây. Toàn bộ câu hỏi được thu thập thông qua [Google Form khảo sát](https://forms.gle/sPy4KpHRhiewLGqE6).
 
-Khảo sát V1 có 13 phản hồi sàng lọc và 11 người tiếp tục. Các kết quả là tự báo cáo/ý định trong mẫu nhỏ, chưa phải hành vi sử dụng StudentMart. Mã E-SV1 được định nghĩa ở [User and Market Research](User-and-Market-Research). D1–D5 là quyết định phạm vi, không phải bằng chứng người dùng.
+Khảo sát V1, ký hiệu SV1, ghi nhận 13 phản hồi sàng lọc và 11 người
+tiếp tục trả lời. Kết quả được sử dụng để đánh giá năm giả định A1–A5,
+trong đó A1 được ưu tiên nghiên cứu bổ sung.
+
+Các câu hỏi được tham chiếu theo mã SV1-Q01 đến SV1-Q22; câu sàng lọc
+được ký hiệu SV1-SCR. Quyết định D01–D07 được trình bày tại
+[Product Decisions](Product-Decisions), với căn cứ và giới hạn riêng.
 
 | Mã | Giả định cần kiểm chứng | Ảnh hưởng đến sản phẩm |
 |---|---|---|
