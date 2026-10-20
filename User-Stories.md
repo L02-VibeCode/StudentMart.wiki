@@ -241,8 +241,6 @@ Nguồn chi tiết: [User and Market Research](User-and-Market-Research) và [Ev
 
 Các tiêu chí được dùng làm căn cứ cho [TASK-24 — Kiểm thử tích hợp và nghiệm thu MVP](https://github.com/L02-VibeCode/StudentMart/issues/25).
 
-Ghi nhận hoạt động tại [TASK-25](https://github.com/L02-VibeCode/StudentMart/issues/26) là yêu cầu hỗ trợ đánh giá các luồng trên, không cần chuyển thành một User Story mang vai trò lập trình viên.
-
 ---
 
 [Critical Assumptions](Critical-Assumptions) · [Evidence Evaluation](Evidence-Evaluation) · [MVP Scope](MVP-Scope) · [Critical User Flows](Critical-User-Flows) · [Traceability](Traceability)
