@@ -84,21 +84,23 @@ Nguồn chi tiết: [User and Market Research](User-and-Market-Research) và [Ev
 
 **Truy vết:** Giả định nhu cầu trao đổi đồ → UN04: tìm người có nhu cầu đổi phù hợp → R04: hỗ trợ tin trao đổi → US04 → Biến thể Trao đổi của tin đăng.
 
-### US05 — Tìm tin phù hợp
+## US05 — Tìm tin phù hợp
 
 **Là sinh viên đang tìm đồ, tôi muốn duyệt, tìm kiếm và lọc tin theo nhu cầu và khu vực để tập trung vào những lựa chọn phù hợp.**
 
-**Tiêu chí chấp nhận**
+### Tiêu chí chấp nhận
 
 - Có thể duyệt danh sách và tìm theo từ khóa.
-- Có thể kết hợp bộ lọc loại tin, danh mục và khu vực.
-- Bộ lọc giá áp dụng cho tin có giá hoặc ngân sách; tin không có giá không được hiểu là miễn phí.
-- Khu vực được chọn thủ công, không bắt buộc cấp quyền vị trí.
-- Danh sách đang mở không hiển thị tin đã hoàn tất, đóng hoặc bị gỡ.
-- Khi không có kết quả, có thể điều chỉnh hoặc xóa bộ lọc.
-- Khi tải thất bại, có thông báo và thao tác thử lại.
+- Có thể kết hợp bộ lọc loại tin, danh mục và khu vực giao dịch.
+- Khu vực được chọn thủ công từ danh sách phục vụ; không bắt buộc cấp quyền vị trí.
+- Bộ lọc khoảng giá áp dụng cho giá bán hoặc ngân sách được khai báo.
+- Khi áp dụng bộ lọc giá, chỉ hiển thị tin có giá hoặc ngân sách nằm trong khoảng đã chọn. Tin không khai báo giá/ngân sách được loại khỏi kết quả lọc giá.
+- Khi không áp dụng bộ lọc giá, tin không có giá/ngân sách vẫn có thể xuất hiện nếu đáp ứng các điều kiện khác. Thông tin chưa khai báo không được hiển thị thành giá 0 hoặc “miễn phí”.
+- Danh sách tin đang mở không hiển thị tin đã hoàn tất, đóng hoặc bị gỡ.
+- Khi không có kết quả, có thể điều chỉnh hoặc xóa bộ lọc, chuyển sang đăng tìm mua hoặc kết thúc tìm kiếm.
+- Khi tải dữ liệu thất bại, hiển thị lỗi và cho phép thử lại; không trình bày lỗi tải như một kết quả tìm kiếm rỗng.
 
-**Truy vết:** Q6–Q8, Q10, Q18 và A1/A3 → UN05: tìm lựa chọn phù hợp với nhu cầu và khu vực → R05: duyệt, tìm kiếm và lọc tin → US05 → Danh sách và tìm kiếm.
+**Truy vết:** SV1-Q06–Q08, SV1-Q10, SV1-Q18 và A1/A3 → UN05: tìm lựa chọn phù hợp nhu cầu và khu vực → R05: duyệt, tìm kiếm và lọc tin → US05 → Danh sách và tìm kiếm → UF01 → TASK-05, TASK-15.
 
 ### US06 — Xem thông tin trước khi liên hệ
 
@@ -115,22 +117,27 @@ Nguồn chi tiết: [User and Market Research](User-and-Market-Research) và [Ev
 
 **Truy vết:** Q11, Q16 và A1/A2 → UN06: có đủ thông tin để cân nhắc liên hệ → R06: hiển thị chi tiết tin và hồ sơ đúng trạng thái → US06 → Chi tiết tin và hồ sơ chủ tin.
 
-### US07 — Liên hệ theo tin đăng
+## US07 — Liên hệ theo tin đăng
 
 **Là sinh viên quan tâm đến một tin, tôi muốn trao đổi với chủ tin trong một hội thoại gắn với món đồ để làm rõ thông tin và thỏa thuận giao dịch.**
 
-**Tiêu chí chấp nhận**
+### Tiêu chí chấp nhận
 
-- Có thể bắt đầu hội thoại từ tin đang mở sau khi đăng nhập.
-- Không bắt buộc verify email trường để chat.
-- Hội thoại thể hiện rõ tin đang được trao đổi.
-- Cùng một cặp người dùng và một tin sử dụng lại hội thoại đã có, tránh tạo trùng.
-- Hai bên có thể gửi và xem tin nhắn văn bản, lịch sử và trạng thái chưa đọc.
-- Chỉ người tham gia có quyền truy cập hội thoại.
-- Tin nhắn gửi thất bại được phân biệt với tin đã gửi và có thể thử lại.
-- Quan hệ chặn ngăn gửi tin nhắn mới; lịch sử được giữ theo quyền truy cập.
+- Người dùng cần đăng nhập để liên hệ; không bắt buộc verify email trường.
+- Không cho phép người dùng tạo hội thoại với chính mình.
+- Chỉ tạo hội thoại mới từ tin đang mở, khi các tài khoản còn quyền tương tác và không có quan hệ chặn.
+- Cùng một cặp người dùng và một tin sử dụng lại hội thoại đã tồn tại, không tạo hội thoại trùng.
+- Hội thoại thể hiện rõ tin đang được trao đổi và trạng thái hiện tại của tin.
+- Hai bên có thể gửi, xem tin nhắn văn bản, lịch sử và trạng thái chưa đọc.
+- Chỉ người tham gia có quyền được truy cập hội thoại; quyền gửi được kiểm tra lại khi gửi tin nhắn.
+- Hội thoại đã tồn tại có thể tiếp tục sau khi tin hoàn tất hoặc được chủ tin đóng, nếu người dùng còn quyền và không có quan hệ chặn. Việc kết thúc tin không tự động kết thúc hội thoại.
+- Tin nhắn được phân biệt thành đang gửi, đã gửi hoặc gửi lỗi. Chỉ hiển thị “đã gửi” sau khi máy chủ xác nhận lưu.
+- “Đã gửi” không đồng nghĩa người nhận đã đọc, phản hồi hoặc hoàn tất giao dịch.
+- Khi gửi lỗi hoặc chưa nhận được xác nhận, nội dung được giữ để thử lại. Thử lại cùng một tin nhắn không tạo bản sao ngoài ý muốn.
+- Quan hệ chặn hoặc hạn chế quyền ngăn gửi tin nhắn mới; lịch sử trước đó được giữ theo quyền truy cập.
 
-**Truy vết:** Q14–Q15, A1/A3 và giả định chat theo tin giúp duy trì ngữ cảnh → UN07: trao đổi thông tin và thỏa thuận thuận tiện → R07: hội thoại riêng gắn với tin → US07 → Chat theo tin.
+**Truy vết:** SV1-Q14–Q15, A1/A3 và giả định chat theo tin giúp duy trì ngữ cảnh → UN07: trao đổi thông tin và thỏa thuận thuận tiện → R07: hội thoại riêng gắn với tin → US07 → Chat theo tin → UF01, UF02b, UF04 → TASK-06, TASK-21.
+
 
 ### US08 — Quản lý nội dung và trạng thái tin
 
@@ -206,21 +213,26 @@ Nguồn chi tiết: [User and Market Research](User-and-Market-Research) và [Ev
 
 **Truy vết:** Q13 và giả định về phiên sử dụng mobile bị gián đoạn → UN12: tiếp tục công việc mà không mất nội dung → R12: lưu bản nháp và phục hồi sau lỗi → US12 → Bản nháp và xử lý lỗi mạng.
 
-### US13 — Nhận biết và tiếp tục hội thoại mới
+## US13 — Nhận biết và tiếp tục hội thoại
 
-**Là người đang trao đổi về một tin, tôi muốn được thông báo khi có tin nhắn mới để có thể quay lại hội thoại và phản hồi thuận tiện.**
+**Là người đang trao đổi về một tin, tôi muốn được thông báo khi có tin nhắn mới để quay lại hội thoại và phản hồi thuận tiện.**
 
-**Tiêu chí chấp nhận**
+### Tiêu chí chấp nhận
 
-- Có thể lựa chọn cho phép hoặc từ chối quyền thông báo.
-- Khi đủ điều kiện về quyền, kết nối và hệ điều hành, tin nhắn mới có thể tạo push cho người nhận.
-- Chạm thông báo mở đúng hội thoại sau khi kiểm tra đăng nhập và quyền truy cập.
-- Nếu chưa đăng nhập, cần xác thực trước khi xem nội dung riêng.
-- Từ chối push không ngăn xem tin mới và trả lời trong hộp thư.
-- Không tạo thông báo trùng gây nhiễu khi đang mở đúng hội thoại.
-- Đăng xuất, đổi tài khoản hoặc bị chặn không để phát sinh thông báo mới trái quyền.
+- Push tin nhắn được triển khai trong MVP đầu tiên; người dùng có thể cho phép hoặc từ chối quyền nhận thông báo.
+- Tin nhắn được máy chủ lưu trước khi phát sinh yêu cầu gửi push. Lỗi gửi push không làm mất tin nhắn trong hội thoại.
+- Khi đủ điều kiện về quyền, kết nối và hệ điều hành, hệ thống gửi push cho người nhận có quyền.
+- Thông báo trên màn hình khóa sử dụng nội dung chung, chẳng hạn “Bạn có tin nhắn mới”; không chứa nội dung trao đổi hoặc thông tin nhạy cảm.
+- Chạm thông báo mở đúng hội thoại sau khi kiểm tra phiên đăng nhập và quyền truy cập hiện tại.
+- Thông báo cũ cũng phải được kiểm tra quyền khi mở; việc từng nhận thông báo không bảo đảm còn quyền xem hội thoại.
+- Nếu chưa đăng nhập, người dùng cần đăng nhập trước khi xem nội dung riêng. Nếu tài khoản hiện tại không có quyền, không hiển thị hội thoại.
+- Nếu hội thoại không còn truy cập được, có thông báo phù hợp và cho phép quay về hộp thư.
+- Từ chối quyền hoặc không nhận được push vẫn có thể xem tin mới, trạng thái chưa đọc và trả lời trong hộp thư.
+- Khi đang mở đúng hội thoại, tin mới được cập nhật trong hội thoại, không tạo thêm thông báo trùng gây nhiễu.
+- Đăng xuất hoặc đổi tài khoản phải cập nhật liên kết thiết bị nhận push; không gửi thông báo mới của tài khoản trước đến phiên hiện tại.
+- Quan hệ chặn hoặc hạn chế quyền ngăn phát sinh tin nhắn và push mới trái quyền.
 
-**Truy vết:** Q14–Q15, giả định thông báo hỗ trợ tiếp tục trao đổi và yêu cầu push trong MVP đầu tiên → UN13: nhận biết tin mới khi không mở app → R13: push và điều hướng an toàn đến hội thoại → US13 → Thông báo tin nhắn.
+**Truy vết:** SV1-Q14–Q15, giả định thông báo hỗ trợ tiếp tục trao đổi và yêu cầu push trong MVP đầu tiên → UN13: nhận biết tin mới khi không mở app → R13: push và điều hướng an toàn đến hội thoại → US13 → Thông báo tin nhắn → UF04 → TASK-17, TASK-19, TASK-20, TASK-21.
 
 ## 3. Mapping với công việc triển khai
 
